@@ -1,45 +1,1465 @@
 {
-  "updated": "2026-12-16T03:39:26.689171+00:00",
+  "updated": "2026-12-16T14:54:56.897110+00:00",
   "items": [
     {
-      "source": "Al Jazeera English",
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "Banksy unveils mysterious new artwork in Wales",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
+      "summary": "The artwork, which Banksy has named The office party, has appeared in Skinner Street in Newport.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797432849.0
+    },
+    {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "How will the BBC licence fee change?",
+      "url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
+      "summary": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797432581.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Her skyter vannet opp:",
+      "url": "https://www.ao.no/her-skyter-vannet-opp/v/80-128-115588",
+      "summary": "",
+      "date_label": "16.12.2026",
+      "timestamp": 1797432419.0
+    },
+    {
+      "source": "BBC Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797432360.0
+    },
+    {
+      "source": "BBC Politics",
+      "category": "verden",
+      "topic": "politikk",
+      "title": "Landlords who fail to fix properties face fast-track seizure",
+      "url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797431648.0
+    },
+    {
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
-      "url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
-      "summary": "Imane Khelif defeats Elsa Hemat by technical knockout in ⁠⁠the sixth and final two-minute round in Paris.",
+      "title": "Supreme Court to review Trump’s appeal of $83M verdict for E. Jean Carroll - CNN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlSk1WNmlGcnJudjU5RzVEcGlFdGVYUk9SNTNWM0RaT2lIM09RODI2SC1DOXh4c2tPd3ZyNzY4U0lVQUhHVWVmTjZZNnZJcWE1M1UteGJJSE9qOUQ4OEtQbXR6UzJVS2NRckc5cmZoWC00TkZvcHFoZ1R2UVA4aE0?oc=5",
+      "summary": "Supreme Court to review Trump’s appeal of $83M verdict for E. Jean Carroll CNN",
       "date_label": "16.12.2026",
-      "timestamp": 1797391446.0
+      "timestamp": 1797431532.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Iran: How war and poverty are militarizing classrooms",
+      "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797431460.0
+    },
+    {
+      "source": "BBC Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797431412.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Beskriver situasjonen som kaotisk. Flere evakuert etter lekkasje: – Så en mann som dro av seg alle klærne",
+      "url": "https://www.ao.no/flere-evakuert-etter-lekkasje-bratt-var-det-ingen-i-gaten/s/80-128-115468",
+      "summary": "En person er alvorlig skadet og store områder i sentrum er sperret av etter lekkasjen.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797431301.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "India-US trade deal: What's at stake for the Indian economy?",
+      "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797431220.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797430978.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797430916.0
     },
     {
       "source": "Al Jazeera English",
       "category": "verden",
       "topic": "annet",
-      "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
-      "url": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
-      "summary": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
+      "title": "Erdogan says political will growing for Turkiye rejoining F-35 programme",
+      "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+      "summary": "This is a breaking news story.",
       "date_label": "16.12.2026",
-      "timestamp": 1797390385.0
+      "timestamp": 1797430604.0
+    },
+    {
+      "source": "The Guardian Culture",
+      "category": "verden",
+      "topic": "kultur",
+      "title": "Microbudgets, documentaries and YouTubers: how 2026 rewrote box office rules",
+      "url": "https://www.theguardian.com/film/2026/dec/16/biggest-movies-box-office-hits",
+      "summary": "While The Odyssey and Spider-Man might have ruled up top, Hollywood’s huge comeback year also saw a wide variety of record-breaking hits As Hollywood kept hoping and praying for the box office to truly return post-pandemic, it had seemed like the strategy was to mindlessly throw money at the problem. More sequels! Bigger explosions! Nostalgia to th",
+      "date_label": "16.12.2026",
+      "timestamp": 1797430384.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Skaper trøbbel i ettermiddagsrushet: – Store forsinkelser",
+      "url": "https://www.ao.no/skaper-trobbel-i-ettermiddagsrushet-store-forsinkelser/s/30-128-28073",
+      "summary": "En alvorlig hendelse i sentrum får konsekvenser for kollektivtrafikken.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797430221.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797430086.0
     },
     {
       "source": "Al Jazeera English",
       "category": "verden",
       "topic": "annet",
-      "title": "US Border Patrol agent charged with murder of Alex Pretti",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
-      "summary": "US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.",
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+      "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+      "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
       "date_label": "16.12.2026",
-      "timestamp": 1797389761.0
+      "timestamp": 1797429847.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Cricket: Why IPL players are being poached by Pakistan",
+      "url": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797429780.0
+    },
+    {
+      "source": "The Guardian Culture",
+      "category": "verden",
+      "topic": "kultur",
+      "title": "The 50 best albums of 2026: No 3 – Fontaines DC: Dopamine Chamber",
+      "url": "https://www.theguardian.com/music/2026/dec/16/the-50-best-albums-of-2026-no-3-fontaines-dc-dopamine-chamber",
+      "summary": "The latest five-star record in an incredible run expands the Irish band’s sound with synths and eerie atmospherics that flesh out their haunting dystopian world • Share your top five albums of the year​ on socials with our handy template • The 50 best albums of 2026 • More on the best culture of 2026 ‘Fuck them little spunkbubbles,” Liam Gallagher ",
+      "date_label": "16.12.2026",
+      "timestamp": 1797429642.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+      "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after voluntary blood tests detected elevated metal levels in some people li",
+      "date_label": "16.12.2026",
+      "timestamp": 1797429641.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
+      "url": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
+      "summary": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones to books, buy them some new clothes or sports gear … and steer them g",
+      "date_label": "16.12.2026",
+      "timestamp": 1797429640.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said ",
+      "date_label": "16.12.2026",
+      "timestamp": 1797429291.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Varmt vann og damp skyter opp av bakken i sentrum – en person alvorlig skadet",
+      "url": "https://www.ao.no/varmt-vann-og-damp-skyter-opp-av-bakken-i-sentrum-en-person-alvorlig-skadet/s/30-128-28064",
+      "summary": "Et større område er sperret av.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797428938.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "McIlroy to co-design course to host 2031 Ryder Cup",
+      "url": "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Rory McIlroy will help design the 2031 Ryder Cup course at Camiral alongside architect Gil Hanse and his partner Jim Wagner.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797428777.0
+    },
+    {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued top American and Chinese AI ⁠companies, seeking a court ​order to block the development and release of AI systems they say pose unacceptable risks to children and public safety, according to a complaint reviewe",
+      "date_label": "16.12.2026",
+      "timestamp": 1797428612.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Cult hero Munyua aiming high on Ally Pally return",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/ckgdp8722pjo?at_medium=RSS&at_campaign=rss",
+      "summary": "Kenyan vet David Munyua returns to the PDC World Championship on Wednesday after earning cult status on his debut 12 months ago.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797428412.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Meta is making it harder for teens to endlessly scroll on Instagram | CNN Business - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0hhNndJWWNGZmUxdU9EYnYwaUNMMU1OY2pteERXcGtUQkhBMk5YaHFDN21uV3dlQ1RLZTRqRHluUjFyd3NQeUlseUxuaXI5a2c4UlBDS2tEUXJOZzQ2d2dlTTh4cEJSZWtjMXVLTE1oQVRUSkhTV1p2ZEgtMnFxQzFRMA?oc=5",
+      "summary": "Meta is making it harder for teens to endlessly scroll on Instagram | CNN Business CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797427926.0
+    },
+    {
+      "source": "BBC Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797427915.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Bil med stans i Operatunnelen",
+      "url": "https://www.ao.no/bil-med-stans-i-operatunnelen/s/30-128-28063",
+      "summary": "",
+      "date_label": "16.12.2026",
+      "timestamp": 1797427756.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797427666.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Man City will still qualify for Europe if they win EFL Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797427547.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+      "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+      "summary": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipality Coastal motel in the Yumurtalık district of Adana. He was carrying a",
+      "date_label": "16.12.2026",
+      "timestamp": 1797427517.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Trump told Xi he was ‘willing to export’ more chips to China, Beijing’s foreign ministry says - CNN",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45TlFvWHVFRlJYNnRzZUxTSjhvRDVfVGdoWllEc2FMNXQ5eUZmT01YRnJEWHJZbXV1UVdkUlBuWHVYQnlHal9DS3k1T2ZId3lzZjBpTXJ5T1JFVUxaMWxmeFI0SVk1QWxnd3JfdWZUakNGZw?oc=5",
+      "summary": "Trump told Xi he was ‘willing to export’ more chips to China, Beijing’s foreign ministry says CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797426983.0
     },
     {
       "source": "Al Jazeera English",
       "category": "verden",
       "topic": "annet",
-      "title": "Barcelona team bus attacked by Zaragoza fans",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
-      "summary": "Real Zaragoza fans pelted FC Barcelona’s team bus with bottles and cans ahead of a Copa del Rey clash in Spain.",
+      "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+      "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+      "summary": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
       "date_label": "16.12.2026",
-      "timestamp": 1797388635.0
+      "timestamp": 1797426587.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "States sue AI companies to block ‘out-of-control’ models - CNN",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pUVF5V3Z6NjlvbGh6cGdjMG1UVUhOQU1LUmhSSHY3ai1VMEhNbmZPWm9oSkxldHpJdi1LazZoMU1nTjI0V2N0OEFyeFAxMjVlWXFvY0tUZlNlcUFKM0l6SXAtMGVVYzFCR0xQRFZHekc?oc=5",
+      "summary": "States sue AI companies to block ‘out-of-control’ models CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797426394.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
+      "url": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us?traffic_source=rss",
+      "summary": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797426380.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
+      "summary": "Follow updates, with build-up and team news coverage, from our live text commentary stream as Ousmane Dembele headlines.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797426290.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Newcastle United announce plan to build new stadium",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797426209.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "RFU warns Cleall for verbally abusing ex-England team-mate",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6p3eg0vp870o?at_medium=RSS&at_campaign=rss",
+      "summary": "Poppy Cleall is given a written warning by the RFU for verbally abusing former England team-mate Lark Atkin-Davies after a match in October.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797425489.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
+      "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+      "summary": "Toronto rally's sponsor also heads conglomerate cleared to acquire controlling stake in major Indian bank.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797425397.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Pay $200 to watch TV or risk going to court. Welcome to Britain’s new reality - CNN",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX0gtSlJ0RGJjSW92RTJaZ0FIRS13dnhlVEYtUVE2Mzdjb05Gd0d1b2t6Rm0zZEc2cHhjeXVOWnRubXo0Wk4zalpDTDJiZnRnQllJUktjdTZlYmppbksxdkZKZFR5b0hrNzhFaW5mUGJIeW9sSlk2MDBhSEhZMno3UE5lYnNSUQ?oc=5",
+      "summary": "Pay $200 to watch TV or risk going to court. Welcome to Britain’s new reality CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797425387.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
+      "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
+      "summary": "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797424850.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+      "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+      "summary": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797424578.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Så stor er sjansen for hvit jul i år: – Det er fremdeles spennende",
+      "url": "https://www.ao.no/sa-stor-er-sjansen-for-hvit-jul-i-ar-det-er-fremdeles-spennende/s/80-128-115123",
+      "summary": "Meteorologen er klar på hvor du må dra hvis du vil sikre deg hvit jul i år.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797424500.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
+      "url": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
+      "summary": "Family of Ginette Kolinka threaten to boycott state event in her memory if Marine Le Pen’s National Rally takes part A bitter row has erupted in France after Marine Le Pen’s far-right National Rally (RN) insisted it would send representatives to a state tribute for a survivor of the Auschwitz-Birkenau Nazi death camp despite the strong objections o",
+      "date_label": "16.12.2026",
+      "timestamp": 1797423252.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
+      "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+      "summary": "Born in Sidi Bouzid, the Arab Spring transformed the region. But daily life for many Tunisians remains a struggle.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797423026.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Indigenous protesters storm Indian state parliament",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
+      "summary": "Indigenous protesters stormed the Chhattisgarh Legislative Assembly in India.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797422750.0
+    },
+    {
+      "source": "The Guardian Culture",
+      "category": "verden",
+      "topic": "kultur",
+      "title": "Best movies of 2026 in the US: No 3 – The Invite",
+      "url": "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite",
+      "summary": "Director Olivia Wilde joins Seth Rogen, Penélope Cruz and Edward Norton for an uncomfortably relatable, euphorically funny night of jabbing, flirting and arguing The best movies of 2026 in the US More on the best culture of 2026 It’s been a year of splashy Imax spectacle (the super-sized format has broken box office records) but it’s also been one ",
+      "date_label": "16.12.2026",
+      "timestamp": 1797422438.0
+    },
+    {
+      "source": "NRK",
+      "category": "norge",
+      "topic": "annet",
+      "title": "Skal du ta fillers? Slik finn du ein trygg klinikk",
+      "url": "https://www.nrk.no/nyttig/skal-du-ta-fillers_-slik-finn-du-ein-trygg-klinikk-1.18091319",
+      "summary": "Det kan vere vanskeleg å vite korleis du kan finne seriøse klinikkar. Her er nokre råd som kan hjelpe deg med å velje rett.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797422396.0
+    },
+    {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "Katie Price pays tribute to mum Amy, 74, after her death",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Amy Price dies after suffering with terminal lung disease.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797422235.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797421487.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "‘It’s a positive’: Trump defends relationship with Putin after G20 summit - CNN",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnI5ckRQazBvd0c3VFExc3ZFcm8wU0VfMnpJMm12NURhYUFxQ29rcEhLVkdCaVNEOHpTMlNBTG5Kb0U3MnE0TEhlbWg5T1NyanZGR2FkMTFJeklqR1gwczFxOEdhMFdxT1BSRDVSQUpmM3k3bjBBMDhJTDAxSnlRSlBsSnhDMzVRMVhURzk2SGRjdVVJUWlzZHRCbEs?oc=5",
+      "summary": "‘It’s a positive’: Trump defends relationship with Putin after G20 summit CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797420859.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797420718.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+      "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797420360.0
+    },
+    {
+      "source": "BBC Politics",
+      "category": "verden",
+      "topic": "politikk",
+      "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797420098.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Forsinkelser på flere trikkelinjer",
+      "url": "https://www.ao.no/forsinkelser-pa-flere-trikkelinjer/s/30-128-28056",
+      "summary": "",
+      "date_label": "16.12.2026",
+      "timestamp": 1797420040.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
+      "url": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
+      "summary": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption A damning, high-level corruption case has resurfaced to embarrass Spain’s conservative People’s party (PP) as it prepares to return to government after winning last month’s snap general election . T",
+      "date_label": "16.12.2026",
+      "timestamp": 1797419898.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+      "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797419460.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Ytterligere to personer pågrepet etter skyting på Ila i Oslo",
+      "url": "https://www.ao.no/ytterligere-to-personer-pagrepet-etter-skyting-pa-ila-i-oslo/s/80-128-114931",
+      "summary": "Totalt er seks personer siktet i saken, etter at det ble avfyrt skudd i et garasjeanlegg på Ila.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797419412.0
+    },
+    {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+      "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+      "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases. Previously, users of BSL had to fingerspell these terms, letter by letter. A ",
+      "date_label": "16.12.2026",
+      "timestamp": 1797419311.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
+      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return u",
+      "date_label": "16.12.2026",
+      "timestamp": 1797418930.0
+    },
+    {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis ",
+      "date_label": "16.12.2026",
+      "timestamp": 1797418896.0
+    },
+    {
+      "source": "Nordre Aker Budstikke",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Føler seg som prøvekaniner etter en måned med kaos: – Situasjonen er fullstendig uholdbar",
+      "url": "https://www.nab.no/foler-seg-som-provekaniner-etter-en-maned-med-kaos-situasjonen-er-fullstendig-uholdbar/s/80-143-52920",
+      "summary": "Ferske tall viser at Gjøvikbanen var blant landets aller dårligste togstrekninger i november. Nå ber flere om svar på hva som egentlig skjer med pendleråren.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797418800.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Bilister advarer hverandre i glatt bakke: – Megakaos",
+      "url": "https://www.ao.no/bilister-advarer-hverandre-i-glatt-bakke-megakaos/s/80-128-114916",
+      "summary": "Flere biler sklir i bakken, en personbil har fått store skader, og bilister reagerer kraftig på manglende strøing.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797418746.0
+    },
+    {
+      "source": "BBC Politics",
+      "category": "verden",
+      "topic": "politikk",
+      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797418693.0
+    },
+    {
+      "source": "Sagene Avis",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Jul på Britannia Hotel: Slik er førjulstiden i Trondheims storstue",
+      "url": "https://www.sageneavis.no/britannia-hotel/hotell/trondheim/test-av-britannia-hotel-slik-er-forjulstiden-i-trondheims-storstue/r/80-95-342559",
+      "summary": "Fra tusenvis av julelys på fasaden til Michelin-mat, sjelden akevitt og luksussuiter. Slik feirer Trondheims mest kjente hotell førjulstiden og selve julehøytiden.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797418648.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Harry and Meghan’s Christmas card offers glimpse of UK home life - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWNsV1hyLUZHU0xaR09PMDZ6a2lLbnpmV1pZSFZLR1BjeHhJWTNXdmxidGxpVDdfdlJQUUZ1UVhEeXh1RGFZXzBFMTlTYzVKM2RaSEdQVGktbWdXeGlHTlZYU2E3TmZCRzcxZ2ttSkFwTm5YaU9wZm1ISFlyenNzci1B?oc=5",
+      "summary": "Harry and Meghan’s Christmas card offers glimpse of UK home life CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797418547.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "How EU-India trade deal will make chocolate and diamonds cheaper",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
+      "summary": "How EU-India trade deal will make chocolate and diamonds cheaper",
+      "date_label": "16.12.2026",
+      "timestamp": 1797418522.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+      "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
+      "summary": "The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797418206.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Trærne i Sofienbergparken",
+      "url": "https://www.ao.no/trarne-i-sofienbergparken/g/80-128-114832",
+      "summary": "",
+      "date_label": "16.12.2026",
+      "timestamp": 1797416718.0
+    },
+    {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797416650.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Tre uker med ekstreme kylling-køer på Storo – dette kan være årsaken",
+      "url": "https://www.ao.no/tre-uker-med-ekstreme-kylling-koer-pa-storo-dette-kan-vare-arsaken/s/80-128-114799",
+      "summary": "Sjefen lar seg særlig overraske over én ting.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797416041.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Fiji is in the grip of an El Niño-fueled water crisis. It’s also shipping water overseas - CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IRGZ0RlhjQjlSQTVnVnRtOHhRV0lxYkVTVEdnN1p4c2xfc24zbjFPNmd3TGFGa2paRmQ4dW1BUGFrY25YUmtldnFzeTRPemZqdzFONWROYlJfaU5WNmwzRDAtcEYtMExhcXFPZ21LZWh4RUtZZVlQRGdIS0k?oc=5",
+      "summary": "Fiji is in the grip of an El Niño-fueled water crisis. It’s also shipping water overseas CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797415792.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Tribal protesters demanding land and jobs storm India state parliament",
+      "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+      "summary": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797415367.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797415356.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+      "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+      "summary": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797415310.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Contractors face a no-win choice: Cooperate with Democrats, and face Trump’s wrath. Refuse, and answer to the public - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeHBLWEw2TlVRU3hzMlBBNTdraDkxcWltenRYUFM2bkg4VnVzWVB5c25uOThXbkdvRkZ4NmNTTk4tY3dSR1Z5eTRLcTM5b2lkdGI1ZGdEMEV3QUJXYXR2NHlSMExpYVY2NkpxYUhaN1FRNXJDTldwS0FERElfcFcyMkRMWQ?oc=5",
+      "summary": "Contractors face a no-win choice: Cooperate with Democrats, and face Trump’s wrath. Refuse, and answer to the public CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797415220.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Pakistan: 10 dead in Balochistan militant attack, army says",
+      "url": "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Pakistan has accused arch-rival India of orchestrating the attack, calling the militants in Balochistan province \"Indian-sponsored terrorists.\"",
+      "date_label": "16.12.2026",
+      "timestamp": 1797414840.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "In the desert of country of Qatar, artists make a work of water - CNN",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OUTlBcmFCbVNNR09XUHl4QXBKV21UdWdRbjFpWHE2eHA3UGI1aWtBQ1lqQU9EZmxsOTFubGotQzRfMnVUaW04XzNETU5JVjY5ak5lOUFMSFFCM2QzZTRrWlh3VUhlYjdneGktSzl5RXFYb29Yb1E?oc=5",
+      "summary": "In the desert of country of Qatar, artists make a work of water CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797414684.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Melding om at person viste frem våpen på Ulven",
+      "url": "https://www.ao.no/melding-om-at-person-viste-frem-vapen-pa-ulven/s/30-128-28051",
+      "summary": "",
+      "date_label": "16.12.2026",
+      "timestamp": 1797414592.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+      "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+      "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797414524.0
+    },
+    {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+      "summary": "Revelations expected to raise further questions over suitability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Business live – latest updates Nvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in publ",
+      "date_label": "16.12.2026",
+      "timestamp": 1797414436.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Japan’s yen continues slide, nearing low that triggered intervention",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+      "summary": "Currency sinks below 162 per dollar, close to 40-year low that prompted joint US-Japanese response.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797414249.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Israel's Eisenkot vows crackdown after attacks on Arab motorists",
+      "url": "https://www.dw.com/en/israel-s-eisenkot-vows-crackdown-after-attacks-on-arab-motorists/a-80236407?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "A bus driver needed medical care after being attacked during a protest in Jerusalem. The violence has put an early test of public safety before Israel's new government, which took office with Arab lawmakers' support.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797414240.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Why have sanctions failed to make Iran and Russia back down?",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+      "summary": "Iran and Russia's adaptation to sanctions exposes the limits of US economic leverage in a changing global order.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797414207.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "EVs are booming in Europe, but German carmakers are falling behind",
+      "url": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?",
+      "date_label": "16.12.2026",
+      "timestamp": 1797413940.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "How Polo Ralph Lauren found a fanbase behind bars - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeEsyaDdVNVRXQXB0eDBXNnFDRWl4VzJyZTU3ZGdHc2c0blVoMUh6SWVfMFhVZFM4Sm5YZFZOTWVqbmh1d1E0VHdKd1NPblBmdl9IaHB1RjZtQUJ3ZVJkTVlMLVhncWhEanNBMjU5eXg2TUllelZVbTh2ZVFUTll0VEpfNA?oc=5",
+      "summary": "How Polo Ralph Lauren found a fanbase behind bars CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797413779.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Boxer Khelif wins first fight since Olympic controversy",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
+      "summary": "Imane Khelif says she is \"only looking at the positive\" after winning her first professional bout since claiming Olympic gold in 2024.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797413720.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+      "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+      "summary": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797413169.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Baker becomes IPL's most expensive England player & Stokes returns",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797412487.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Injuries decimate Australia & NZ for second Test",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Injuries decimate Australia and New Zealand with four key bowlers ruled out of second Test in Adelaide",
+      "date_label": "16.12.2026",
+      "timestamp": 1797412423.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+      "summary": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797412313.0
+    },
+    {
+      "source": "BBC Politics",
+      "category": "verden",
+      "topic": "politikk",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797412290.0
+    },
+    {
+      "source": "Sagene Avis",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Test av spa: Her får du mest for pengene",
+      "url": "https://www.sageneavis.no/spa/spabehandling/vestkantbadet/test-av-spa-her-far-du-mest-for-pengene/r/80-95-340228",
+      "summary": "Prisene og hva du faktisk får for pengene varierer enormt når du skal unne deg en pause fra hverdagen. Vi har testet svært ulike spa.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797412178.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Mapping the growing threats facing mosques across the US",
+      "url": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+      "summary": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797411393.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Forfatter erkjenner å ha voldtatt jente på Oslo-adresse",
+      "url": "https://www.ao.no/en-forfatter-er-tiltalt-for-a-ha-voldtatt-en-jente-pa-en-oslo-adresse-for-flere-ar-siden/s/80-128-114643",
+      "summary": "Han er derimot uenig i hvordan tiltalen er formulert.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797411074.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe",
+      "url": "https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797410640.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Forsinkelser på bussene drar ut på formiddagen: – Oppsiktsvekkende glatt flere steder",
+      "url": "https://www.ao.no/forsinkelser-pa-bussene-drar-ut-pa-formiddagen-oppsiktsvekkende-glatt-flere-steder/s/80-128-114553",
+      "summary": "Glatte veier og vanskelige kjøreforhold skaper store forsinkelser i morgentrafikken.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797409467.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "No win in nine - can O'Neil save big-spending Ipswich?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
+      "summary": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
+      "date_label": "16.12.2026",
+      "timestamp": 1797409382.0
+    },
+    {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "Messy politics of funding the BBC far from over",
+      "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797409115.0
+    },
+    {
+      "source": "BBC Politics",
+      "category": "verden",
+      "topic": "politikk",
+      "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797409115.0
+    },
+    {
+      "source": "Nordre Aker Budstikke",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Innstillinger i morgenrushet – vanskelige kjøreforhold",
+      "url": "https://www.nab.no/innstillinger-i-morgenrushet-vanskelige-kjoreforhold/s/80-143-53518",
+      "summary": "Ruter melder om forsinkelser på flere bussruter onsdag.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797409100.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+      "summary": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
+      "date_label": "16.12.2026",
+      "timestamp": 1797409027.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
+      "url": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
+      "summary": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797408115.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Florida couple charged with manslaughter after pet raccoon kills baby at daycare - CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWQ3RLTkN3QUhIVjFRWXdwdzJNTWZMZkc3SktURDhvUFVQTWV6ZGRsRkpsQ0drZUs5dTBRdUdxX0tIT21oRmV3b3VLb2wtS05ENXpicF9WcEY1ay16WDJqYUNEY0h1a2J2VGRYZ2l3RkpXeUx5Y1pNRnVsOHA?oc=5",
+      "summary": "Florida couple charged with manslaughter after pet raccoon kills baby at daycare CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797407905.0
+    },
+    {
+      "source": "Sagene Avis",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "16. desember julekalender 2026: Vinn HyperX Quadcast 2 gaming-mikrofon",
+      "url": "https://www.sageneavis.no/julekalender/adventskalender/jul/julekalender-16-desember-2026-vinn-hyperx-quadcast-2-gaming-mikrofon/s/80-95-327866",
+      "summary": "Det er sjansen til å vinne en gaming-mikrofon den 16. desember.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797407664.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+      "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
+      "summary": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797407651.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "How Man Utd youngsters can help first-team situation",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797407568.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+      "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
+      "summary": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797407567.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
+      "url": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss",
+      "summary": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797407528.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Cacace and his 'dream team' a match made in heaven",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o?at_medium=RSS&at_campaign=rss",
+      "summary": "Anthony Cacace pays tribute to his \"dream team\" of coaches as he prepares to defend the WBA super-featherweight title against Nick Ball on Saturday.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797407485.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan",
+      "url": "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "The governing coalition is criticizing Alternative for Germany's plan to establish a \"remigration\" office. Elsewhere, a man suspected of planning an attack on a high-speed train is set to be sentenced. DW has more.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797407100.0
+    },
+    {
+      "source": "BBC Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797406960.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797406720.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797406107.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
+      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
+      "summary": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections in France. The prime minister said that he still believed ",
+      "date_label": "16.12.2026",
+      "timestamp": 1797405166.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Europe, US and Australia increasingly buy cocaine from Latin America",
+      "url": "https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797404880.0
+    },
+    {
+      "source": "The Guardian Culture",
+      "category": "verden",
+      "topic": "kultur",
+      "title": "Shadow play: haunting images from a sleep laboratory – in pictures",
+      "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/16/susan-kae-grant-haunting-images-from-sleep-laboratory-dreams-in-pictures",
+      "summary": "After undergoing sleep research, US photographer Susan kae Grant transformed her eerie, whimsical and evocative dreams into stunning monochrome images Continue reading...",
+      "date_label": "16.12.2026",
+      "timestamp": 1797404431.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "The climbing 'nerd' drawn back to the sport by her Paralympic dream",
+      "url": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss",
+      "summary": "Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797403455.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797403445.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+      "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news po",
+      "date_label": "16.12.2026",
+      "timestamp": 1797402147.0
+    },
+    {
+      "source": "BBC Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "date_label": "16.12.2026",
+      "timestamp": 1797402065.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797401353.0
+    },
+    {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+      "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797401132.0
+    },
+    {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the",
+      "date_label": "16.12.2026",
+      "timestamp": 1797400967.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Former tennis chief banned for 18 years for match-fixing",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&at_campaign=rss",
+      "summary": "A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797400955.0
+    },
+    {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
+      "url": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
+      "summary": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence. HSTikkyTokky, a divisive social media star with more than half a million followers, whose real name is Harriso",
+      "date_label": "16.12.2026",
+      "timestamp": 1797400830.0
+    },
+    {
+      "source": "Nordre Aker Budstikke",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Kjelsåsbarna inviterer: Stor julekonsert i Grefsen kirke",
+      "url": "https://www.nab.no/kjelsasbarna-inviterer-stor-julekonsert-i-grefsen-kirke/s/80-143-53502",
+      "summary": "Konserten er en begivenhet som barna storgleder seg til, og den sikrer julestemning hos alle små og store.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797400628.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "US: ICE agent who killed Alex Pretti charged with murder",
+      "url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's \"Operation Metro Surge.\"",
+      "date_label": "16.12.2026",
+      "timestamp": 1797400020.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797399671.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+      "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven \"severely decomposed\" bodies were recovered earlier in the morning. DW has the latest.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797398520.0
+    },
+    {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
+      "summary": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved Apple has withheld the public release of controversial new features for its watch product that allow users to record summaries of their conversations, and recall the transcript of the last 15 seconds of a ",
+      "date_label": "16.12.2026",
+      "timestamp": 1797398493.0
+    },
+    {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re go",
+      "date_label": "16.12.2026",
+      "timestamp": 1797397580.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Trump is proposing a military aircraft sale to Libya. Russian troops on the ground raise red flags, congressional sources say - CNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmJCMU5jN2xWaVJXbG1TbVNVc0FhaEh3Ti1PVFpOMVVwNG1hODdoX1lnWnNnZ01IcHBPN1NsSmYwQ0FuUFEwbVN5bE4zUTlsTUZIbnQtYTNYYTdyVEtETmEyZ1R1U3c3Q0RjdC1xUmFhV0JyRHNPR25KSEFIY1RwLXhkWXBzMlk?oc=5",
+      "summary": "Trump is proposing a military aircraft sale to Libya. Russian troops on the ground raise red flags, congressional sources say CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797397281.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Analysis: Trump’s legal retribution campaign has turned into a clown show | CNN Politics - CNN",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45QU4wZHlnWnFOYnQ4TW9NVVdVYXdhZXlxcGNEczRocUlHRDhVWmlSeGlnZERnQnBzQ3RqVkptSVpLeHpnZ3ItTkpIdE5BYWxRbjVuRzY2RzJQX1pKZmg4RUVqN2hVWGJzTnJRWFA3Mmx5VUhDSi1Hbg?oc=5",
+      "summary": "Analysis: Trump’s legal retribution campaign has turned into a clown show | CNN Politics CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797397281.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "The one real, significant shift from Trump’s G20 summit - CNN",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
+      "summary": "The one real, significant shift from Trump’s G20 summit CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797397280.0
+    },
+    {
+      "source": "Nordre Aker Budstikke",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Jordmor Marianne delte en spesiell melding: – Rørende og overveldende",
+      "url": "https://www.nab.no/jordmor-marianne-bidrar-langt-uttapa-jobben-rorende-og-overveldende/s/80-143-51777",
+      "summary": "– Jeg kommer jo veldig tett på. Man får jo nesten litt morsfølelse, sier hun og smiler.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797397200.0
+    },
+    {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797396862.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "‘Keep it in your pants man’: Political strategist on Jensen Huang new revelations - CNN",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHF2VWhTMENhcGlXallCcFFSV29vTmVieUN2S284OEZLM1BnMlU1ODdhOWNicDJNd0Q4RHlBM0t5Qlp4ajZVNDJaM0dlVTY2b0lYdjQtbGxuT1hBWFBsZ0VaNUZFUF82ZnFzbFY4RGRXSW1vUGtBUW43NlloZ0lFQzUzNXdPVURRX1lTSk5RZHlvVTdHdi1sYkt6VjduV0JvOXlVaXN6d1dVYXdRYWd1Yi1ndF9pQ0gyTWFRQm1MaXJhME5NcF9v?oc=5",
+      "summary": "‘Keep it in your pants man’: Political strategist on Jensen Huang new revelations CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797396627.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Attorney for Alex Pretti’s family: ‘this was a murder’ - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0hMMVpENU8tNzh5d2Jsa2xMOXI4ay1BZ3UwUUhibFV6MlBXZUN5WVlYMGlyRWRBOVo3emRqemlQVHVQUTBRZnV0LTl5QnNwYndmNlhiX0s0dUJoQ2haNFNWYzZIQjJEUU1PSXNURG92UnNvMGRBZjJ4c2FrTWVtVlJac3pDT0xaSWktdGN1NVpucHpqNzR0bUpLYzc1eDh0R0E?oc=5",
+      "summary": "Attorney for Alex Pretti’s family: ‘this was a murder’ CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797395452.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Cuba to grant presidential pardon to more than 700 prisoners",
+      "url": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "The Cuban government has not specified if political prisoners are among the people who will be released early.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797395100.0
+    },
+    {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+      "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criticised the prime minister, Anthony Albanese, after a cover of their son",
+      "date_label": "16.12.2026",
+      "timestamp": 1797393268.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Kaitlan Collins pushes Trump on corruption concerns - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzJ0TzMwdkVzay1kbXJuSGRzMFlzeW43aVhhYURHamNhZExBb2d6a21pU00zbFZlZUc3TmloQVVSZlVFblhQZkxJREstVEd3S3ZPQTN1WTlfdU9oS1JqVmJ5N3dUaHRFTXRrTDBkRDBlQnNhbk5pWGo3REJHM1laWGRFcEk4R2V4Sl8zTUVnZlBrMy01TnFaMk9RTFUxUXMxWnRKMkpGNTJobjM2bmZRcmc4UTdGQmlENGlmYTVhaHo?oc=5",
+      "summary": "Kaitlan Collins pushes Trump on corruption concerns CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797392451.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Nvidia CEO Jensen Huang admits to having sex with more foreign women: NY Times - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVRoSG1aRGh0cncwMW9Vd1U0VFRnX1gxZlpUQjhsWHgwalRYaWJvQ3ZhQVFxRmJyY0pZRkdoaGJlLUtaZGpsZjN6elE2RkNRZnNRdkd5VFdmOUV2WjZLblFZMWVLeF82NkVYVm56ZGxUZktVVXIzMWNrRG1SY3FmdFplQQ?oc=5",
+      "summary": "Nvidia CEO Jensen Huang admits to having sex with more foreign women: NY Times CNN",
+      "date_label": "16.12.2026",
+      "timestamp": 1797392185.0
+    },
+    {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797390046.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797388949.0
     },
     {
       "source": "CNN",
@@ -52,44 +1472,14 @@
       "timestamp": 1797388560.0
     },
     {
-      "source": "BBC World",
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Trump closes G20 summit by defending relationship with Putin",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+      "title": "Howard Lutnick’s ‘personal counsel’ issued a statement ahead of his Senate testimony. But it wasn’t his lawyer - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTnp0M0FEOFc2b2RJdG9yWU8zSmFzNmNuYnhLNHFWc0QzVGFaQzFzUUJKcmE1NDZvWkhjMkVocmV6VlZ4ZDhPTVhSX2FZX2gwc283VE5oMGtfT3E2R3NtTnFyUlFyd0Y2Z0lqNWUxTDJrQ3NFSDUwRVB2MlNCTjF6cUZPYVJBWXJpOUhQbVE0YlhBaUljd2JBbzJpZTdoek5KY0dv?oc=5",
+      "summary": "Howard Lutnick’s ‘personal counsel’ issued a statement ahead of his Senate testimony. But it wasn’t his lawyer CNN",
       "date_label": "16.12.2026",
-      "timestamp": 1797388499.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-      "summary": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797386962.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-      "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
-      "summary": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797386834.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
-      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
-      "summary": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797386176.0
+      "timestamp": 1797387300.0
     },
     {
       "source": "The Guardian",
@@ -112,24 +1502,24 @@
       "timestamp": 1797385467.0
     },
     {
-      "source": "The Guardian",
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
-      "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Get our weekend culture and lifestyle email Warning: Aboriginal and Torres Strait Islander readers are advised that this article contains images and names of Indigenous Austr",
+      "title": "Cha chaan tengs are catching on around the world - CNN",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVUcyWXpnRURjaURkZXlWZGJTZVJGZnk2SjB4eUJMemZiZFdvUS1tYXlUd25Ic3lyOWpOT2dIN3JEOUo2OUVtLWVBdFNkeHY2d3F3WjlleUZzOTdTa042MFE0MkNYM3NSVDZ2bTJuS0VjTzViSTV0dC1XV0JNSnhZNnpETHFPellqTUE1dg?oc=5",
+      "summary": "Cha chaan tengs are catching on around the world CNN",
       "date_label": "16.12.2026",
-      "timestamp": 1797384991.0
+      "timestamp": 1797385020.0
     },
     {
-      "source": "Al Jazeera English",
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-      "summary": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+      "title": "2 LaGuardia controllers were fired for leaving early on night jet hit truck, memo shows - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3dtaGIxSF9IR2tfekI5U1FnWkFvcjBmMGRWemtfRnU3dnNTenBHQ1F3YWY2MnVtVEJVSGFYdzVpcnNFOVI5SU9IRnRqcHAwemJFM1JhSEV1TV9pLU5WTkg5eUF6SDFPTUc1ZV9jeGowOGxLLXBzdnNta3ZxZEtSdmJwRGRGZENEWmc?oc=5",
+      "summary": "2 LaGuardia controllers were fired for leaving early on night jet hit truck, memo shows CNN",
       "date_label": "16.12.2026",
-      "timestamp": 1797384940.0
+      "timestamp": 1797383220.0
     },
     {
       "source": "CNN",
@@ -152,84 +1542,24 @@
       "timestamp": 1797382860.0
     },
     {
-      "source": "Al Jazeera English",
+      "source": "BBC World",
       "category": "verden",
       "topic": "annet",
-      "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
-      "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
-      "summary": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
       "date_label": "16.12.2026",
-      "timestamp": 1797382537.0
+      "timestamp": 1797380635.0
     },
     {
-      "source": "CNN",
+      "source": "BBC World",
       "category": "verden",
       "topic": "annet",
-      "title": "Venezuela says it’s granting the ‘largest pardon in history’ amid US pressure. Here’s what we know - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNm9mZE9JdFJoVFl5XzBhTmxCZUhheWg5QnZHQTJ3ckdjMXBJa1gzQUlBbHZYalpqRUg2ZkpaNFl2VE5zNkZnc1piSTZFQ3lSOEtMVGNJbTNWb3VhT2dldXdHTWoxcDNvd21LZmEyTlNJTi1YaXhkc0tSXzZvam05SDFKaw?oc=5",
-      "summary": "Venezuela says it’s granting the ‘largest pardon in history’ amid US pressure. Here’s what we know CNN",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
       "date_label": "16.12.2026",
-      "timestamp": 1797381360.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Former Spanish interior minister sentenced to 12 years in corruption case",
-      "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
-      "summary": "Jorge Fernandez Diaz and his deputy were convicted of revealing secrets, a cover-up and embezzling public funds.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797381123.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "How is Sudan’s war testing regional alliances?",
-      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-      "summary": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797379862.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Apartment evictions spark violent clashes in Berlin",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
-      "summary": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797379353.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Supreme Court rules against high school wrestler who didn’t want to compete against transgender athletes - CNN",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaFlqa25FajZmRHprcEpCVmdWbGlWU2VLSGtXYjZVUklxQ0YyYzUzM01MSEFJd0hMdUQzU0lMcHhTOHVqdjlsbG9FUWR2b01FUXpKUjBpN0FrcVVLcTc1bm5yN2diTkJHdmtaUUlWbmZKYkNscTRReVZoOHZsQ1d5b2owYVhxNkhVRDYxNjNjdnFmd2FxUFp5YzkxSnpUQmpRNW9XVVdJa1RIWGlPalE?oc=5",
-      "summary": "Supreme Court rules against high school wrestler who didn’t want to compete against transgender athletes CNN",
-      "date_label": "16.12.2026",
-      "timestamp": 1797379320.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-      "summary": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797379200.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Cummins to miss second NZ Test through injury",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
-      "summary": "Australia captain Pat Cummins is ruled out of the second Test against New Zealand with a shoulder injury.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797378873.0
+      "timestamp": 1797379621.0
     },
     {
       "source": "Deutsche Welle",
@@ -237,29 +1567,9 @@
       "topic": "annet",
       "title": "Ukraine: Trump questions Zelenskyy's interest in Russia peace deal",
       "url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.",
+      "summary": "US President Donald Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Russia and Ukraine held their biggest prisoner swap since the full-scale invasion in 2022.",
       "date_label": "15.12.2026",
       "timestamp": 1797378060.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Protesters target British company with links to Israeli arms firm",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
-      "summary": "Activists smashed windows and sprayed paint on TT Electronics’ office protesting the company’s links with Elbit Systems.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797377889.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "EU seeks ban on AI use to discipline, fire employees",
-      "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
-      "summary": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797377396.0
     },
     {
       "source": "Nordre Aker Budstikke",
@@ -270,26 +1580,6 @@
       "summary": "Fortsatt er dørene stengt hos restauranten på Storo.",
       "date_label": "15.12.2026",
       "timestamp": 1797377338.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
-      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
-      "summary": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797377059.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
-      "summary": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797376951.0
     },
     {
       "source": "BBC Sport",
@@ -342,16 +1632,6 @@
       "timestamp": 1797375621.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-      "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-      "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797374447.0
-    },
-    {
       "source": "BBC Sport",
       "category": "verden",
       "topic": "sport",
@@ -362,104 +1642,14 @@
       "timestamp": 1797373680.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
-      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
-      "summary": "Reversing a decision from his first term, Trump says at the G20 that Ankara will get F-35s and F-16s 'quickly'.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797373421.0
-    },
-    {
-      "source": "BBC Politics",
-      "category": "verden",
-      "topic": "politikk",
-      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797373077.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-      "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee in New South Wales has been rejected by the state’s planning commiss",
-      "date_label": "15.12.2026",
-      "timestamp": 1797372366.0
-    },
-    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
-      "title": "Germany: Success of AfD puts democracy to the test",
-      "url": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.",
+      "title": "AfD control of eastern state tests postwar consensus in Germany",
+      "url": "https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.",
       "date_label": "15.12.2026",
       "timestamp": 1797372360.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
-      "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
-      "summary": "Jesus Ochoa, 44, is accused of firing eight times at Pretti, a nurse who was observing immigration agents.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797372204.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Residents return to wrecked homes after deadly Serbia factory blast",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
-      "summary": "Residents of Baric, Serbia returned to shattered homes after a factory explosion killed at least 14 people.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797372042.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
-      "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797372003.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "A grand jury refused to indict James Comey, but the Justice Department didn’t tell the court - CNN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTRQM3Y4MEIySm5USWhYbGpZY09pZU8wYnFWN3RvNmNKUzNqa2wtWkRxVjZiSWNiVGpJXzEwUHlXd2ZYOFdYcEJ2YURqdWQwZjdyU0EwR2xIVk1GVzN6RlFRRnIyakw0SzRXMkhsa1YzZFBWZURtRzFKUmxBMkRfRU9HR2xTM3c?oc=5",
-      "summary": "A grand jury refused to indict James Comey, but the Justice Department didn’t tell the court CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797371947.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-      "summary": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797371145.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Australia’s most complained about commercials revealed",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
-      "summary": "Lyka’s ad for dog food depicting a messy poo pickup garnered the most individual complaints Get our breaking news email , free app or daily news podcast Australians do not want to see dog poo at dinner or laugh with a telco, according to newly revealed viewer feedback. Commercials regulator Ad Standards received nearly 6,000 complaints this year, w",
-      "date_label": "15.12.2026",
-      "timestamp": 1797371055.0
     },
     {
       "source": "The Guardian Technology",
@@ -472,46 +1662,6 @@
       "timestamp": 1797370945.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Who’s in control of the Strait of Hormuz?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
-      "summary": "Both Iran and the US say they are in charge of the strategic waterway.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797370613.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797370358.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-      "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
-      "summary": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797369895.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "The Dow just wiped out its 2026 gains - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5",
-      "summary": "The Dow just wiped out its 2026 gains CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797369590.0
-    },
-    {
       "source": "Nordre Aker Budstikke",
       "category": "lokalt",
       "topic": "annet",
@@ -522,16 +1672,6 @@
       "timestamp": 1797368808.0
     },
     {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-      "summary": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the country – hours after Marco Rubio and JD Vance were pictured ",
-      "date_label": "15.12.2026",
-      "timestamp": 1797368408.0
-    },
-    {
       "source": "BBC Technology",
       "category": "verden",
       "topic": "teknologi",
@@ -540,16 +1680,6 @@
       "summary": "A music streaming platform is banning fully AI-generated content.",
       "date_label": "15.12.2026",
       "timestamp": 1797368400.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "CCTV footage of teen suspects on subway before fatal attack on Chinese immi",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss",
-      "summary": "Newly released surveillance footage shows the moments before a fatal attack on Chinese immigrant chef Jie Cai Liang.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797368034.0
     },
     {
       "source": "Nordre Aker Budstikke",
@@ -567,59 +1697,9 @@
       "topic": "kultur",
       "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
       "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
-      "summary": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’ Johnny Depp , formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor next year, according to the Hollywood Reporter . Emmy-n",
+      "summary": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’ Johnny Depp , formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor next year, according to the Hollywood Reporter . The Em",
       "date_label": "15.12.2026",
       "timestamp": 1797367716.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Trump allies move to fast-track his Lincoln Memorial promenade project in surprise vote behind closed doors - CNN",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02RTd3M3lnYnRMTUt3WG1WM1FrbmFNdEdCcm1pTjRyb0Y2V2U3SmhIWm14cV9iSDF0bXN6eXRXQVI1U2ttQWl2RzNzbTVkekRDUUNZUnhQR0x5dks2bHFQbDNxTlprWklNZ3hQLU1SamVwS1FqNlEybzRKYWN0UQ?oc=5",
-      "summary": "Trump allies move to fast-track his Lincoln Memorial promenade project in surprise vote behind closed doors CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797367694.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Prince William criticises football finance regulations",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797366936.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "New Israeli foreign minister promises to crack down on settler violence",
-      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "summary": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine. Yair Lapi",
-      "date_label": "15.12.2026",
-      "timestamp": 1797366706.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Federal agent charged in the shooting death of Minnesota protester Alex Pretti - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLU01X3otOWVFdkxnbnFjTGI3RTg4ZTFKVUsxM0VIMHlsYkNJTnRsTUVMUnF1aFE3QURXdXdLNWRTbGZmTWpNOEJtSGgtX2dIVHhyaFNZTnNlcHVUQkxEYlNNZlFrVGNvSEZyOUc0WUZxak9HTDZOZWZUVmx2NmtNd2NYOA?oc=5",
-      "summary": "Federal agent charged in the shooting death of Minnesota protester Alex Pretti CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797365918.0
-    },
-    {
-      "source": "Sagene Avis",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Tre uker med ekstreme kylling-køer på Storo – dette kan være årsaken",
-      "url": "https://www.sageneavis.no/tre-uker-med-ekstreme-kylling-koer-pa-storo-dette-kan-vare-arsaken/s/80-144-14901",
-      "summary": "– Vi håpte jo dette skulle gå bra, men dette har gått over våre forventninger. Vi er kjempefornøyde, sier daglig leder Ronny Gjøse. Men hva er det som gjør at det er konstant kø i tre uker til en nyåpnet kyllingrestaurant?",
-      "date_label": "15.12.2026",
-      "timestamp": 1797365349.0
     },
     {
       "source": "BBC Sport",
@@ -642,26 +1722,6 @@
       "timestamp": 1797364320.0
     },
     {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Nationwide arrest warrant issued for federal agent charged in the fatal shooting of Minnesota protester Alex Pretti - CNN",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YY2phOERrYXZLRzNEOEw5eDdla3lQdHgyVTZCUXYyWFNYNXVTcTZFRmNYR1UzQ3VEcnRHU3Bka1U3c2RWQ3ZURmFEVlNKb2RMUjFMTk82QU11UzZnOGRvTTFSNVVDN1BsajhjLW1ncUpvSmYxS2NUM0pkZlBiZw?oc=5",
-      "summary": "Nationwide arrest warrant issued for federal agent charged in the fatal shooting of Minnesota protester Alex Pretti CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797363691.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Maduro raid soldier accused of misusing classified info to make $400,000 on Polymarket takes the stand in his own defense - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRU5sakJnMXVNWTFQMXFRVWc1T0xmQ3NVSF9mVTBtU1lFNURpOGgtejktMzFwemJUalliZVk3U21WRkpWeV90YThjS212ZnVGdGFpSXNZR3NYYlJ0QXl0eHlmUXBJVXlHbDIxekRQN29YaHc0cU1fN2ZYMi1tNU5mcE03MA?oc=5",
-      "summary": "Maduro raid soldier accused of misusing classified info to make $400,000 on Polymarket takes the stand in his own defense CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797363420.0
-    },
-    {
       "source": "BBC World",
       "category": "verden",
       "topic": "annet",
@@ -670,26 +1730,6 @@
       "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
       "date_label": "15.12.2026",
       "timestamp": 1797363173.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift - CNN",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRWxCdjNKQkc0cTJtd3ZBMTZYcDRDYndWcy1aY2ZnWnBnUVB3dElFVjBZRXJmYnB0RnNONzFEMEd3bHB1a21DNVVWbGdrbGlJMXFMRzJJdzc0a0JMZEQyZXZpWU9lWmNXUzVaT1dlT05IY3U4SU9uVGZOYXFLR2VXTXpPNEFZUQ?oc=5",
-      "summary": "Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797362987.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Man accused of planting bomb at US Air Force base is returned to US from China to face charges - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnNXMk1sa0l4WkgycDZnNTRqR0FQRjRDdUlxaFVmcW5CVWhVM2JTcFkwUzluTnltb19OblpNQmRsNlpsQjdvOU9tN1RCY1VqNkE5RURmLW1KdDU1eEpPUExBd1ZOZ0hjb1JpSWhOcWRXNWF1MVRzX0pETEtuYjdTTlNucHBsVEJB?oc=5",
-      "summary": "Man accused of planting bomb at US Air Force base is returned to US from China to face charges CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797362105.0
     },
     {
       "source": "Deutsche Welle",
@@ -705,31 +1745,21 @@
       "source": "BBC Entertainment",
       "category": "verden",
       "topic": "underholdning",
+      "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+      "url": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+      "summary": "King Charles says too many people will feel isolated and lonely at Christmas.",
+      "date_label": "15.12.2026",
+      "timestamp": 1797361875.0
+    },
+    {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
       "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
       "url": "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&at_campaign=rss",
       "summary": "Channel 4 said it was \"conscious of the potential impact\" of the film on sexual abuse victims.",
       "date_label": "15.12.2026",
       "timestamp": 1797360710.0
-    },
-    {
-      "source": "BBC Politics",
-      "category": "verden",
-      "topic": "politikk",
-      "title": "Scottish government opposes BBC licence fee council tax add-on",
-      "url": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Deputy First Minister Jenny Gilruth and Culture Secretary Màiri McAllan said the plans would \"cut across\" Scottish Parliament responsibilities.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797360521.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Europe takes €260m step towards becoming independent space power",
-      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
-      "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tension",
-      "date_label": "15.12.2026",
-      "timestamp": 1797359068.0
     },
     {
       "source": "BBC Entertainment",
@@ -742,26 +1772,6 @@
       "timestamp": 1797358978.0
     },
     {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Trafikkulykke mellom bil og lastebil",
-      "url": "https://www.ao.no/trafikkulykke-mellom-bil-og-lastebil/s/30-128-28016",
-      "summary": "Ingen personer er skadet.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797358902.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Dionne Warwick is retiring, once again proving she is in a class by herself - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80VGFsSXRiYVhqby0xeFlxNGYzX2lMOThtSUVRV1hmN1htVHAtOEZ2NjlsNnp2VzExNGVTTzgyZzlncVJPM1VFQjNlQXE1c1ZrRTBpMU0tSXdUb2lwTWl1WUNac2hQUEg2R1I0MW91ektGelZWd3ZFd2NB?oc=5",
-      "summary": "Dionne Warwick is retiring, once again proving she is in a class by herself CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797358219.0
-    },
-    {
       "source": "BBC Technology",
       "category": "verden",
       "topic": "teknologi",
@@ -770,16 +1780,6 @@
       "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
       "date_label": "15.12.2026",
       "timestamp": 1797357763.0
-    },
-    {
-      "source": "BBC Entertainment",
-      "category": "verden",
-      "topic": "underholdning",
-      "title": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
-      "url": "https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&at_campaign=rss",
-      "summary": "Set in Port Talbot, the new BBC drama tells a \"gripping\" tale of family, community and their secrets.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797357645.0
     },
     {
       "source": "Nordre Aker Budstikke",
@@ -797,49 +1797,9 @@
       "topic": "annet",
       "title": "Police partially clear Berlin anarchist squat, Rigaer Strasse 94",
       "url": "https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "The partial clearance is the upshot of a legal battle lasting years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme left anarchist scene. More than 50 people were detained in the operation.",
+      "summary": "The partial clearance comes after a legal battle that lasted years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme-left anarchist scene. More than 50 people were detained in the operation.",
       "date_label": "15.12.2026",
       "timestamp": 1797357540.0
-    },
-    {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Foreldrene må dra barna ut. Unikt «treningssenter» tar helt av: – Over tusen var innom",
-      "url": "https://www.ao.no/fotballsenteret-touch-n-pa-okern-i-oslo-tar-helt-av-over-tusen-var-innom/s/80-128-113524",
-      "summary": "Det nye senteret på Økern har tiltrekker tusenvis.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797357523.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSHY0WDh5cTRMTmdEeHhCbDJuR25RU1B3LTlpY1dGY1doc01kMVQtS21jc080blJabWQ5OGc4QTBBYUVWV0pycU1rOTRwbUZfSlltQkZxNEhhYjlpY1B4MjAxRGJ0UHhrejhhbXo1QTZLeGh4UXNmWHZrYmxpOVljbHgzeXFKQk1mcVE?oc=5",
-      "summary": "Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797357214.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Root 'grateful' for grandfather's influence",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss",
-      "summary": "England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797356589.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-      "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
-      "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising",
-      "date_label": "15.12.2026",
-      "timestamp": 1797356571.0
     },
     {
       "source": "BBC World",
@@ -852,46 +1812,6 @@
       "timestamp": 1797356523.0
     },
     {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "What now as Dundee search for eighth manager in eight years?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmj4r72j25z8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
-      "date_label": "15.12.2026",
-      "timestamp": 1797356394.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Malins set to leave Saracens for Lyon",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr868zg94184o?at_medium=RSS&at_campaign=rss",
-      "summary": "Saracens back Max Malins will join French club Lyon at the end of the season.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797356273.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Verstappen race engineer Lambiase to join McLaren in July",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS&at_campaign=rss",
-      "summary": "McLaren reach a deal with Red Bull for Max Verstappen's former race engineer Gianpiero Lambiase to join as their chief racing officer on 1 July next year.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797356105.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797355947.0
-    },
-    {
       "source": "The Guardian",
       "category": "verden",
       "topic": "annet",
@@ -902,34 +1822,14 @@
       "timestamp": 1797355909.0
     },
     {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "FDA grants first approval to multicancer test for people 50 and older - CNN",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEduNjZveTNLNnFWTTBLWjZCZFVKX0g1azhQNVhQTlNUYnJEb1l0WTJyYjYwWW1fYldkbG9RSmh2a1RlUFRJVXQ3VmNCWVBvMDJVOVNZWEpkdzRrR3hCTTIxTUlRb1Btd0NHdWhQUXU4c1Yyb3VBcEtLZTNEMXZPcjg3aC0?oc=5",
-      "summary": "FDA grants first approval to multicancer test for people 50 and older CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797355186.0
-    },
-    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
       "title": "G20: No mention of Ukraine in final 'Doral Declaration'",
       "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "The White House has posted a 'Doral Declaration' as the G20 summit winds down in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as \"Super Intelligence.\" DW has more.",
+      "summary": "The White House has posted a \"Doral Declaration\" as the G20 summit coincluded in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as \"Super Intelligence.\" DW has more.",
       "date_label": "15.12.2026",
       "timestamp": 1797354960.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Teenager Self becomes second-youngest main-draw winner",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss",
-      "summary": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797354885.0
     },
     {
       "source": "BBC World",
@@ -952,16 +1852,6 @@
       "timestamp": 1797354053.0
     },
     {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "What Trump’s post-tariff playbook should look like with China - CNN",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VTWRoM2FhTVIxUjF1N2VteWVoV2szbHhkY01WRzV6WG95NGFmM0VaejQxRDV0b1YyMWpIUmtqYXdURUVncTQ5SV8xaVliOENYbDRJUzNhQXJDT0dpT01lMXpUclVjeHJvOEVGYzFldWY4VG1V?oc=5",
-      "summary": "What Trump’s post-tariff playbook should look like with China CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797354020.0
-    },
-    {
       "source": "BBC Sport",
       "category": "verden",
       "topic": "sport",
@@ -970,56 +1860,6 @@
       "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
       "date_label": "15.12.2026",
       "timestamp": 1797353933.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797353357.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797353341.0
-    },
-    {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Politiet og kommunen vil ha slutt på dette. Nå trapper de opp innsatsen på Grønland",
-      "url": "https://www.ao.no/politiet-og-kommunen-vil-ha-slutt-pa-dette-na-trapper-de-opp-innsatsen-i-oslo/s/80-128-113020",
-      "summary": "Politiet og kommunen trapper opp innsatsen mot næringen på Grønland. Flere steder står også for tur.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797353110.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
-      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-      "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions Let’s bring you a bit more on the AfD’s controversial media plans, which w",
-      "date_label": "15.12.2026",
-      "timestamp": 1797351222.0
-    },
-    {
-      "source": "The Guardian Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-      "summary": "UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas food Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses. The UK’s second biggest supermarket chain said the hack was linked to its Christ",
-      "date_label": "15.12.2026",
-      "timestamp": 1797350937.0
     },
     {
       "source": "The Guardian Culture",
@@ -1042,16 +1882,6 @@
       "timestamp": 1797349627.0
     },
     {
-      "source": "BBC Entertainment",
-      "category": "verden",
-      "topic": "underholdning",
-      "title": "Katie Price pays tribute to mum Amy, 74, after her death",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Amy Price dies after suffering with terminal lung disease.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797348235.0
-    },
-    {
       "source": "Sagene Avis",
       "category": "lokalt",
       "topic": "annet",
@@ -1062,46 +1892,6 @@
       "timestamp": 1797347641.0
     },
     {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Wolt-bud tatt i fartskontroll tolv ganger på kort tid: – Manglende respekt",
-      "url": "https://www.ao.no/wolt-bud-tatt-i-fartskontroll-tolv-ganger-i-valerengtunnelen-i-oslo/s/80-128-112999",
-      "summary": "Selv har mannen forklart at han ikke visste at han kjørte for fort.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797347426.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Is The Garment knitting pattern a sweater or a joke? - CNN",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0M0RtSVNqbkpua0V3M0tHRzhhTlI0YlJqaThqNzZzTjFuZ1VsSkprdnlHaXNGSEppTk1CNS1kVnJUUGZJaEJCN29FejR2ZGNOa3M3SzZ1UHhFd1Y4QkViZlM4dkpHcHJOM081Z3ZBcW9CZVpsaEJuYw?oc=5",
-      "summary": "Is The Garment knitting pattern a sweater or a joke? CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797346820.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
-      "date_label": "15.12.2026",
-      "timestamp": 1797346117.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797346007.0
-    },
-    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
@@ -1110,16 +1900,6 @@
       "summary": "Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.",
       "date_label": "15.12.2026",
       "timestamp": 1797345300.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Glasgow coach Smith backed as Townsend's successor",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5wy4r09z238o?at_medium=RSS&at_campaign=rss",
-      "summary": "Franco Smith would do \"a stellar job\" if he was Gregor Townsend's successor as Scotland coach, says Glasgow assistant Nigel Carolan.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797345058.0
     },
     {
       "source": "BBC Sport",
@@ -1140,16 +1920,6 @@
       "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
       "date_label": "15.12.2026",
       "timestamp": 1797343598.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers",
-      "summary": "Exclusive : Daughter of Geoffrey Victor Skinner wants his body exhumed and buried with his son in family’s plot Get our breaking news email , free app or daily news podcast A Sydney father was mistakenly buried in an unmarked grave with six strangers, including a dead baby, prompting his devastated family to demand urgent reforms to Australia’s des",
-      "date_label": "15.12.2026",
-      "timestamp": 1797343205.0
     },
     {
       "source": "The Guardian Technology",
@@ -1202,16 +1972,6 @@
       "timestamp": 1797343140.0
     },
     {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Bilbrann på E6: – Flammer og mye røyk",
-      "url": "https://www.ao.no/bilbrann-pa-e6-flammer-og-mye-royk/s/30-128-28001",
-      "summary": "",
-      "date_label": "15.12.2026",
-      "timestamp": 1797342779.0
-    },
-    {
       "source": "The Guardian",
       "category": "verden",
       "topic": "annet",
@@ -1222,46 +1982,6 @@
       "timestamp": 1797342720.0
     },
     {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "NY governor announces $350 million in funding for subway safety after Jacky Liang’s death - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sUWwxMVhUWGw4SG9nMmNHV0hucVFxZHRMVjY5ZDVqaFVWdngwUmxMQkVDLTFMamJoRTlSSkxuMS1sVHpUMGdhLXFsRjRlRFJJd1ZFZTVQdnlIOFBUN1I3NHdURVYyX0p6NU52TFN5MFpBMEtiOUZfY0lB?oc=5",
-      "summary": "NY governor announces $350 million in funding for subway safety after Jacky Liang’s death CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797342664.0
-    },
-    {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Klar beskjed: – Bør dra «så fort som juling»",
-      "url": "https://www.ao.no/klar-beskjed-bor-dra-sa-fort-som-juling/s/80-128-114100",
-      "summary": "Det er snø, men så spørs det hvor lenge den blir.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797342416.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "DOJ argues Trump’s arch necessary to defend DC from terror attacks, prevent ‘harm and death’ - CNN",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRFBDTjRyc0pDYnA0TmR4Si1KbmFPWU04UlZrZWxtWjM1OXJCY0poUk14OVRiQ1JJQ0UxQXF6VXNCNWZaYWc3MzFOalg3aHB0ZHg1ZnY0NVpOejUteDktV2hvWWtpdVZkbTdlOEJKd0k1QzhKWENHMHBTcjhFazQ4ZDlhNkx2RVV3RDJWVnREWFQ?oc=5",
-      "summary": "DOJ argues Trump’s arch necessary to defend DC from terror attacks, prevent ‘harm and death’ CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797342182.0
-    },
-    {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Reagerer på ektemannens «trønderjulebord» på Lorry: – Drikker seg driting og sanseløse",
-      "url": "https://www.ao.no/reagerer-pa-ektemannens-tronderjulebord-pa-lorry-drikker-seg-driting-og-sanselose/f/80-128-113947",
-      "summary": "Har du noen gang blitt så full på julebord at du har mistet kontrollen? Da mener Sanna Sarromaa at du har et problem.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797341878.0
-    },
-    {
       "source": "BBC Politics",
       "category": "verden",
       "topic": "politikk",
@@ -1270,16 +1990,6 @@
       "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
       "date_label": "15.12.2026",
       "timestamp": 1797341511.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "EU greenlights assisted driving software for Musk's Tesla",
-      "url": "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "The technology takes over most driving functions but still requires a person to be behind the wheel. The EU decision comes despite repeated criticism from Tesla founder Elon Musk.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797341400.0
     },
     {
       "source": "Sagene Avis",
@@ -1312,16 +2022,6 @@
       "timestamp": 1797340906.0
     },
     {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Fury-Joshua watched by 21m - fewer than Paul-Joshua fight",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&at_campaign=rss",
-      "summary": "Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797340781.0
-    },
-    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
@@ -1352,56 +2052,6 @@
       "timestamp": 1797339609.0
     },
     {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Israel looks to reset EU relations, vows crackdown on settler violence",
-      "url": "https://www.dw.com/en/israel-looks-to-reset-eu-relations-vows-crackdown-on-settler-violence/a-80228493?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "The EU's top diplomat welcomed the change in tone on settler attacks in the occupied West Bank, but said there were still \"worrying\" policies to discuss.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797339360.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797339352.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797339078.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Big-money Pakistan Super League offers have rocked foundations - Fleming",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
-      "summary": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797336406.0
-    },
-    {
-      "source": "The Guardian Culture",
-      "category": "verden",
-      "topic": "kultur",
-      "title": "Best movies of 2026 in the US: No 4 – Tender Loving Care",
-      "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
-      "summary": "Mike Leigh bowed out with a film about friendship and family as warm as it is stinging – beautifully acted and thrillingly real The best movies of 2026 in the US More on the best culture of 2026 The release of 2024’s Hard Truths was both a welcome embrace and a stinging slap to the face. It was Mike Leigh’s first contemporary movie for 14 years, si",
-      "date_label": "15.12.2026",
-      "timestamp": 1797336008.0
-    },
-    {
       "source": "BBC Sport",
       "category": "verden",
       "topic": "sport",
@@ -1410,66 +2060,6 @@
       "summary": "Touchdowns from JK Dobbins, Bhyashul Tuten and Jakobi Meyers help Jacksonville Jaguars beat Pittsburgh Steelers 27-9 to put them within touching distance of the AFC South title.",
       "date_label": "15.12.2026",
       "timestamp": 1797335910.0
-    },
-    {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Kvartal tre serie",
-      "url": "https://www.ao.no/kvartal-tre-serie/g/80-128-113053",
-      "summary": "",
-      "date_label": "15.12.2026",
-      "timestamp": 1797335732.0
-    },
-    {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Dukker opp over hele byen i jula: – Mye større enn det man trodde",
-      "url": "https://www.ao.no/loren-torshov-bjolsen-og-sagene-har-sin-helt-egen-julebrus/v/80-128-112900",
-      "summary": "",
-      "date_label": "15.12.2026",
-      "timestamp": 1797335191.0
-    },
-    {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Klager på støy: – Går utover både søvn og livskvalitet",
-      "url": "https://www.ao.no/klager-pa-stoy-gar-utover-bade-sovn-og-livskvalitet/s/80-128-113011",
-      "summary": "– Vi har over lengre tid vært plaget av støy, skriver en Lilleaker-beboer. Nå ser Kiwi på løsninger som kan minske støyen.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797334950.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Off-duty federal officer said he feared for his life before fatally shooting woman in San Francisco road rage incident - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN0VPUEZkVm0tR0stLWgzaENUZFM2NFBURUl2RG9RZllFUlRoNG1UMjVqOXJ2OXNwSUttMGdoRm42NFhzRVNXa2Nyb3Vadnc3Y01INnNvZHpEeFZySmtDLWVfT3pyTVY0LTRZcTRFdmlJVE9vZlIwY1JkZXZjcGE0LXRQV2V2Z3hjQVE?oc=5",
-      "summary": "Off-duty federal officer said he feared for his life before fatally shooting woman in San Francisco road rage incident CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797334762.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Sicilian town to fine visitors who take selfies by graves of notorious mafia bosses - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTjY3R3g4Y21IZ3lDTkVkODNSY01SRG1jTlVFSGhtVENqZVY2Qm5pTG1XaGtxNnJaUnhkZ0RCME5aZi1aVU5fVDZBUjNzTlhBaDdsTGpUTFBGdG10MDc1VFFmTnpFTVE3a3UwMTVJMHlMQjNzdjg2emZSdzZxNXE5dk11bw?oc=5",
-      "summary": "Sicilian town to fine visitors who take selfies by graves of notorious mafia bosses CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797334540.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797334372.0
     },
     {
       "source": "BBC World",
@@ -1502,16 +2092,6 @@
       "timestamp": 1797333546.0
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Massive search operation after mine explosion in West Bengal",
-      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797333307.0
-    },
-    {
       "source": "The Guardian Technology",
       "category": "verden",
       "topic": "teknologi",
@@ -1522,16 +2102,6 @@
       "timestamp": 1797333115.0
     },
     {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "South Korea introduces free native AI chatbots",
-      "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Three of the country's top AI firms have announced South Korea-based chatbots to counter the influence of US models. Roughly half of South Korea's 51 million residents have used generative artificial intelligence.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797332940.0
-    },
-    {
       "source": "BBC Entertainment",
       "category": "verden",
       "topic": "underholdning",
@@ -1540,26 +2110,6 @@
       "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
       "date_label": "15.12.2026",
       "timestamp": 1797332889.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year - CNN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qRktZYWdTOUl2eUtSOTFhTGVJOGJqazVnMTNXUkgzZjZ6ZzVuQm9jNjRKcUJfdlhZajVGSm1Na2FoTFd3X05YOE1wQ0pkSGxPNDVZVDlYalV6Tl9UMDZEUnpocm9OalE4SGRmRUFzQkJtQVltMmtGRFlKODA?oc=5",
-      "summary": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797332421.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Trump attempted to rewrite Jan. 6. Democrats plan to take the narrative back - CNN",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lX2NRQkw5bkV4MnhsNXVfM0FQMlRSQVNib0x6bXMtRkllS3RLWEc2cU9yRUhMS3JsUU5qYy1iMUVlWm9NZXZQMjFpZ2FsVjdVVG9SWmdlV01WUk5CNWd5c1dHOGJJa2pEWnVJQ0hB?oc=5",
-      "summary": "Trump attempted to rewrite Jan. 6. Democrats plan to take the narrative back CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797332420.0
     },
     {
       "source": "BBC World",
@@ -1592,26 +2142,6 @@
       "timestamp": 1797331920.0
     },
     {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Greener skies: How the aviation industry can reduce its climate impact",
-      "url": "https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797331860.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Can the US stop Nvidia's AI chips reaching China?",
-      "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797331380.0
-    },
-    {
       "source": "BBC Sport",
       "category": "verden",
       "topic": "sport",
@@ -1620,16 +2150,6 @@
       "summary": "How British sprinter Bronson Hearn-Smith caught the attention of millions with his unusual racing style.",
       "date_label": "15.12.2026",
       "timestamp": 1797330054.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
-      "url": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "President Abelardo de la Espriella had promised to sever ties with Cuba and Nicaragua during his presidential campaign. The Cuban government accused Bogota of \"clear subordination\" to US President Donald Trump",
-      "date_label": "15.12.2026",
-      "timestamp": 1797329760.0
     },
     {
       "source": "Sagene Avis",
@@ -1682,16 +2202,6 @@
       "timestamp": 1797328812.0
     },
     {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Russia and Ukraine begin the biggest prisoner swap of the war - CNN",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NZHdESldiOGpNSlJ2SmdJVlJGeENhenktYnQ4LW9oNmFnNm1QbG1rY1R4UGhGMExqTmpxSkRLWEg4OTNjV2hYMUszUG5NYS0xSWlVWXp1eGhzQW9JeVVfT2dDdTJqb0kwVnBaRk4tSXI0RXJ4SHNYOFFOTQ?oc=5",
-      "summary": "Russia and Ukraine begin the biggest prisoner swap of the war CNN",
-      "date_label": "15.12.2026",
-      "timestamp": 1797328706.0
-    },
-    {
       "source": "BBC Politics",
       "category": "verden",
       "topic": "politikk",
@@ -1700,36 +2210,6 @@
       "summary": "Sophie Brimble, 20, was killed in 2017 when her boyfriend Jay Bayliss crashed the car while racing.",
       "date_label": "15.12.2026",
       "timestamp": 1797328383.0
-    },
-    {
-      "source": "Nordre Aker Budstikke",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Nabo hørte redselsskrik og gråt fra kjelleren da 12-åring ble holdt fanget i villastrøk: – Du vet at du ikke kommer hjem i natt?",
-      "url": "https://www.nab.no/nabo-horte-redselsskrik-og-grat-fra-kjelleren-da-12-aring-ble-holdt-fanget-i-villastrok-du-vet-at-du-ikke-kommer-hjem-i-natt/s/80-143-52617",
-      "summary": "",
-      "date_label": "15.12.2026",
-      "timestamp": 1797327626.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Players claim £182m in lost earnings from LIV Golf",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo?at_medium=RSS&at_campaign=rss",
-      "summary": "A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a number of companies, are claiming lost earnings of about $345m (£269m) as part of LIV Golf's bankruptcy proceedings.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797327331.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
-      "url": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Just days after assuming control, the far-right Alternative for Germany government in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797327240.0
     },
     {
       "source": "BBC Politics",
@@ -1742,46 +2222,6 @@
       "timestamp": 1797327139.0
     },
     {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Frozen dreams: Walt Disney myths and the science of cryonics",
-      "url": "https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Walt Disney died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797326820.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Saxony-Anhalt: AfD premier to establish 'remigration office'",
-      "url": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797325860.0
-    },
-    {
-      "source": "The Guardian Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "Even AI agents get distracted by video games, study finds",
-      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-      "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or Frogge",
-      "date_label": "15.12.2026",
-      "timestamp": 1797325216.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797324472.0
-    },
-    {
       "source": "The Guardian Culture",
       "category": "verden",
       "topic": "kultur",
@@ -1792,16 +2232,6 @@
       "timestamp": 1797324055.0
     },
     {
-      "source": "Nordre Aker Budstikke",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "– Bør dra «så fort som juling»",
-      "url": "https://www.nab.no/bor-dra-sa-fort-som-juling/s/80-143-52584",
-      "summary": "Det er snø, men så spørs det hvor lenge den blir.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797323654.0
-    },
-    {
       "source": "Sagene Avis",
       "category": "lokalt",
       "topic": "annet",
@@ -1810,16 +2240,6 @@
       "summary": "Dagens luke handler om dagligvareprisene rett før jul.",
       "date_label": "15.12.2026",
       "timestamp": 1797323128.0
-    },
-    {
-      "source": "Nordre Aker Budstikke",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Gult farevarsel for Nordre Aker",
-      "url": "https://www.nab.no/gult-farevarsel-for-nordre-aker/s/80-143-52557",
-      "summary": "Etter gårsdagens snøfall bør man være obs på dette.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797322271.0
     },
     {
       "source": "The Guardian Culture",
@@ -1842,34 +2262,24 @@
       "timestamp": 1797321188.0
     },
     {
-      "source": "BBC World",
+      "source": "The Guardian Culture",
       "category": "verden",
-      "topic": "annet",
-      "title": "'Some of them I do not like': Trump on G20 leaders",
-      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "topic": "kultur",
+      "title": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
+      "url": "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz",
+      "summary": "Nancy Meyers’ cosy seasonal romance is about new beginnings, the thrill of escape and the possibility of change. We speak to the real-life Kate Winslets and Cameron Diazs who threw caution to the wind Twenty years ago, two lonely, dissatisfied women stumbled into a clunky, early 00s online chatroom and spontaneously agreed to trade homes for the Ch",
       "date_label": "15.12.2026",
-      "timestamp": 1797320548.0
+      "timestamp": 1797318015.0
     },
     {
-      "source": "The Guardian Technology",
+      "source": "The Guardian Culture",
       "category": "verden",
-      "topic": "teknologi",
-      "title": "Burnham plans to embed AI across UK public services and economy",
-      "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-      "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the techn",
+      "topic": "kultur",
+      "title": "Zero AD: The Birth of Christ review – more life in a child’s nativity play than in this New Testament origins story",
+      "url": "https://www.theguardian.com/film/2026/dec/15/zero-ad-the-birth-of-christ-review",
+      "summary": "Solemn biblical drama from the faith-based studio behind Sound of Freedom features Jim Caviezel as a panto-villain Herod and Ben Mendelsohn as the devil The nativity play of any infant school in the land is likely to offer more dynamic performances of Joseph and Mary than this solemn biblical drama, whose musical soundtrack keeps giving us a keenin",
       "date_label": "15.12.2026",
-      "timestamp": 1797320017.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "'A lot of confusion' - why isn't Earps starting for London City?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?",
-      "date_label": "15.12.2026",
-      "timestamp": 1797318976.0
+      "timestamp": 1797316213.0
     },
     {
       "source": "NRK",
@@ -1880,6 +2290,16 @@
       "summary": "Bjørnar har stort sett levd på åtte kvadratmeter og mest i mørket de siste 25 årene. Enda lenger har leger kranglet om hvordan ME skal behandles. Nå har svaret kommet.",
       "date_label": "15.12.2026",
       "timestamp": 1797314400.0
+    },
+    {
+      "source": "BBC Politics",
+      "category": "verden",
+      "topic": "politikk",
+      "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+      "summary": "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.",
+      "date_label": "15.12.2026",
+      "timestamp": 1797313823.0
     },
     {
       "source": "NRK Sport",
@@ -1980,426 +2400,6 @@
       "summary": "Du må helt ned til tolvteplass på inntektslista i bydel Sagene for å finne en millionær under 30 år. Her er de 30 under 30 som tjente mest i bydelen i fjor.",
       "date_label": "14.12.2026",
       "timestamp": 1797289260.0
-    },
-    {
-      "source": "The Guardian Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
-      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-      "summary": "PM hopes to finalise deal on international safeguards when UK hosts G20 next year but says getting US and China onboard will be ‘challenge’ Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He w",
-      "date_label": "14.12.2026",
-      "timestamp": 1797288876.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Morocco appoints first ambassador to Israel to deepen ties",
-      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-      "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “T",
-      "date_label": "14.12.2026",
-      "timestamp": 1797288863.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Hull punish Spurs' early errors to extend unbeaten run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797287577.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797284298.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-      "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feat",
-      "date_label": "14.12.2026",
-      "timestamp": 1797279166.0
-    },
-    {
-      "source": "BBC Politics",
-      "category": "verden",
-      "topic": "politikk",
-      "title": "Ex-MP's face 'turned evil' before alleged groping",
-      "url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Conor McGinn, 42, is accused of grabbing a junior colleague's breasts, bottom and crotch in 2022.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797277587.0
-    },
-    {
-      "source": "BBC Politics",
-      "category": "verden",
-      "topic": "politikk",
-      "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-      "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797277062.0
-    },
-    {
-      "source": "The Guardian Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-      "summary": "Issues affected Word, Teams, Powerpoint and Outlook in Europe while India’s largest airline cancelled 287 flights Microsoft service outages in India and western Europe hit business operations and forced India’s largest airline to cancel nearly 300 flights on Monday. In India, the tech giant’s Azure cloud computing service suffered outages. In Europ",
-      "date_label": "14.12.2026",
-      "timestamp": 1797272814.0
-    },
-    {
-      "source": "The Guardian Culture",
-      "category": "verden",
-      "topic": "kultur",
-      "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
-      "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
-      "summary": "Jamie Dornan, Kate Winslet, Anya Taylor-Joy and Ian McKellen star in the Andy Serkis-directed adventure taking place before Peter Jackson’s original trilogy The Lord of the Rings is further down the path toward a big-screen return as Warner Bros has released the first teaser for next year’s The Lord of the Rings: The Hunt for Gollum, directed by An",
-      "date_label": "14.12.2026",
-      "timestamp": 1797272315.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Manuela Schwesig: Can she rebuild Germany's battered SPD?",
-      "url": "https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797269700.0
-    },
-    {
-      "source": "NRK Sport",
-      "category": "norge",
-      "topic": "sport",
-      "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
-      "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
-      "summary": "",
-      "date_label": "14.12.2026",
-      "timestamp": 1797269697.0
-    },
-    {
-      "source": "BBC Politics",
-      "category": "verden",
-      "topic": "politikk",
-      "title": "Burnham says he would never ditch the pound in future EU reset",
-      "url": "https://www.bbc.co.uk/news/articles/cmn80ep4eyx5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Burnham said his 10 year plan will lay out the \"next stage\" of Britain's relationship with the EU.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797268071.0
-    },
-    {
-      "source": "The Guardian Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "The age of tech-dread is here – and I am ready to be more analogue than ever | Zoe Williams",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/age-of-tech-dread-shift-to-analogue",
-      "summary": "Hackers are coming for our savings, our data and our fridges, while I’m suddenly dreaming of vinyl records, battery-fuelled torches and five-pound notes On a true crime podcast the other day, someone was describing the amazing breakthroughs in DNA detection. Where once a perpetrator would have had to leave a full hair neatly on their victim in orde",
-      "date_label": "14.12.2026",
-      "timestamp": 1797267073.0
-    },
-    {
-      "source": "BBC Politics",
-      "category": "verden",
-      "topic": "politikk",
-      "title": "'No squeamishness' in grooming gangs inquiry, says chairwoman",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Baroness Anne Longfield warns that similar abuse is \"still happening now\" as the inquiry holds its first hearing.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797266266.0
-    },
-    {
-      "source": "BBC Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797263876.0
-    },
-    {
-      "source": "Sagene Avis",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Barnehagestreiken spenner bein på førjulsmagien: – En voksengreie som barna ikke skal trenge å tenke på",
-      "url": "https://www.sageneavis.no/barnehagestreiken-spenner-bein-pa-fojulsmagien-en-voksengreie-som-barna-ikke-skal-trenge-a-tenke-pa/s/80-144-14646",
-      "summary": "Mandag morgen ble barnehagestreiken trappet opp. Samme ettermiddag møttes barna i FUS-barnehagene Lillohøyden og Fernanda for å skape sin egen julemagi utenfor gjerdene.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797263316.0
-    },
-    {
-      "source": "BBC Entertainment",
-      "category": "verden",
-      "topic": "underholdning",
-      "title": "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797260880.0
-    },
-    {
-      "source": "The Guardian Culture",
-      "category": "verden",
-      "topic": "kultur",
-      "title": "Spring Awakening review – beloved musical reawakens for an underpowered revival",
-      "url": "https://www.theguardian.com/stage/2026/dec/14/spring-awakening-review",
-      "summary": "Studio Seaview, New York Duncan Sheik and librettist Steven Sater’s Tony-winning adaptation of the 1891 makes its way back to the stage but there are too many wrong notes It has been over 10 years since the musical Spring Awakening, composer Duncan Sheik and librettist Steven Sater’s musical adaptation of German dramatist Frank Wedekind’s 1891 play",
-      "date_label": "14.12.2026",
-      "timestamp": 1797260454.0
-    },
-    {
-      "source": "Sagene Avis",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Mener kommunen stikker kjepper i hjulene: – Vi må permittere folk",
-      "url": "https://www.sageneavis.no/mener-kommunen-stikker-kjepper-i-hjulene-vi-ma-permittere-folk/s/80-144-14259",
-      "summary": "To ganger i året inviterer Bymiljøetaten til gratis overhaling av sykler. Sykkelreparatør Olav mener tilbudet går på bekostning av bransjen.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797260400.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-      "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-      "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president, Abelardo de la Espriella, to clamp down. De la Espriella, in power since August, has launc",
-      "date_label": "14.12.2026",
-      "timestamp": 1797258894.0
-    },
-    {
-      "source": "Sagene Avis",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Bruker KI til å regulere lyskryss",
-      "url": "https://www.sageneavis.no/bruker-ki-til-a-regulere-lyskryss/v/80-144-14877",
-      "summary": "",
-      "date_label": "14.12.2026",
-      "timestamp": 1797257887.0
-    },
-    {
-      "source": "The Guardian Culture",
-      "category": "verden",
-      "topic": "kultur",
-      "title": "The 50 best albums of 2026: No 5 – Charli xcx: Music, Fashion, Film",
-      "url": "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film",
-      "summary": "After the exposing Brat phenomenon, Charli reclaims something for herself on an intricate, silly, stylish record that boils guitars down to liquid metal and keeps fans guessing • Share your top five albums of the year​ on socials with our handy template • The 50 best albums of 2026 • More on the best culture of 2026 In 2026, being a pop star increa",
-      "date_label": "14.12.2026",
-      "timestamp": 1797256854.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
-      "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
-      "summary": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed, calling his crimes “extremely despicable”. The public broadcaster NHK",
-      "date_label": "14.12.2026",
-      "timestamp": 1797255909.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goon",
-      "date_label": "14.12.2026",
-      "timestamp": 1797255219.0
-    },
-    {
-      "source": "Sagene Avis",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Nytt Asterix-album kommer i 2027",
-      "url": "https://www.sageneavis.no/asterix/obelix/egmont/nytt-asterix-album-bekreftet-for-2027-se-det-kryptiske-hintet-fra-skaperne/s/80-95-336404",
-      "summary": "Det 42. albumet om Asterix og Obelix har fått utgivelsesdato, og denne gangen blir gallerne hjemme i landsbyen.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797254094.0
-    },
-    {
-      "source": "BBC Entertainment",
-      "category": "verden",
-      "topic": "underholdning",
-      "title": "Lost Henry VIII portrait goes on display",
-      "url": "https://www.bbc.co.uk/news/articles/cwd018y104r8o?at_medium=RSS&at_campaign=rss",
-      "summary": "The painting, owned by Warwickshire County Council, was first thought to be a copy of the original.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797253382.0
-    },
-    {
-      "source": "The Guardian Culture",
-      "category": "verden",
-      "topic": "kultur",
-      "title": "Robert Pattinson is not a misogynist. Will this be a problem if he’s playing James Bond? | Stuart Heritage",
-      "url": "https://www.theguardian.com/film/2026/dec/14/robert-pattinson-is-not-a-misogynist-james-bond",
-      "summary": "According to Christina Ricci, Pattinson is not sexist. Which is great, but could be a disaster for fans, since James Bond loves chauvinism almost as much as he loves guns Those of us with long enough memories will remember the outcry when Daniel Craig was first named as James Bond in 2005. The cause of the outcry was twofold; first, he had blond ha",
-      "date_label": "14.12.2026",
-      "timestamp": 1797253261.0
-    },
-    {
-      "source": "BBC Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797252787.0
-    },
-    {
-      "source": "Sagene Avis",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Ti av årets beste bøker",
-      "url": "https://www.sageneavis.no/kjendis/ti-av-arets-beste-boker/r/80-95-335123",
-      "summary": "Disse ti bøkene fra 2026 anbefaler Nettavisens bokanmeldere.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797251540.0
-    },
-    {
-      "source": "The Guardian Culture",
-      "category": "verden",
-      "topic": "kultur",
-      "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
-      "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
-      "summary": "On first anniversary of parents’ death, Jake says reported argument at Conan O’Brien’s party ‘didn’t happen’ On the first anniversary of the deaths of Rob Reiner and Michele Singer Reiner, their son Jake has said, contrary to initial reports , there was no argument between them and his younger brother Nick, who is set to go on trial for their murde",
-      "date_label": "14.12.2026",
-      "timestamp": 1797251152.0
-    },
-    {
-      "source": "The Guardian Culture",
-      "category": "verden",
-      "topic": "kultur",
-      "title": "From ice cathedrals to alien-like flora: international landscape photographer of the year 2026",
-      "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/14/international-landscape-photographer-of-the-year-2026",
-      "summary": "Max Terwindt of the Netherlands has won the 2026 international landscape photographer of the year, and Judith Mijderwijk of Austria has won photograph of the year. You can view the full results on the international landscape photographer of the year site Continue reading...",
-      "date_label": "14.12.2026",
-      "timestamp": 1797251071.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed bui",
-      "date_label": "14.12.2026",
-      "timestamp": 1797250165.0
-    },
-    {
-      "source": "The Guardian Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
-      "summary": "The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Paris Hilton is now at the forefront of the fight against deepfake pornography. In recent months, the 45-year-old has repeatedly joi",
-      "date_label": "14.12.2026",
-      "timestamp": 1797249652.0
-    },
-    {
-      "source": "The Guardian Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed. More than 40,000 users reported problems with Instagram during the ear",
-      "date_label": "14.12.2026",
-      "timestamp": 1797247245.0
-    },
-    {
-      "source": "The Guardian Culture",
-      "category": "verden",
-      "topic": "kultur",
-      "title": "All I want for Christmas is who? Writers on the best festive songs you might not know",
-      "url": "https://www.theguardian.com/music/2026/dec/14/writers-on-the-best-christmas-songs-you-might-not-know",
-      "summary": "As Mariah Carey and Bing Crosby rule the holiday playlists once again, Guardian writers have picked their favourite lesser-known seasonal picks A Spotify playlist of all the chosen tracks Christmas is the cruellest time of the year: the annual attempt to keep the holiday puppet dancing even as its strings fray more with every passing December. Cris",
-      "date_label": "14.12.2026",
-      "timestamp": 1797246021.0
-    },
-    {
-      "source": "BBC Entertainment",
-      "category": "verden",
-      "topic": "underholdning",
-      "title": "TV star Lee Majors hailed as 'true professional' after death at 87",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797245402.0
-    },
-    {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "Du kan bli lurt av kjensla isbadet gir deg",
-      "url": "https://www.nrk.no/trondelag/isbading-ser-ikkje-ut-til-a-hjelpe-pa-restitusjon-etter-styrketrening-1.18092760",
-      "summary": "Det kan gi deg godkjensla. Men musklane dine ser ikkje ut til å få hjelp av kulda.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797244989.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carry",
-      "date_label": "14.12.2026",
-      "timestamp": 1797242274.0
-    },
-    {
-      "source": "The Guardian Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
-      "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver. In such a “hot” conflict, the destruction comes from missil",
-      "date_label": "14.12.2026",
-      "timestamp": 1797234072.0
-    },
-    {
-      "source": "Sagene Avis",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Test av Sennheiser Accentum Clip: God på løpetur, men skuffer i hverdagen",
-      "url": "https://www.sageneavis.no/senneheiser-accentum-clip-test/orepropper/oreproppertest/test-av-sennheiser-accentum-clip-skuffer-stort-til-hverdagsbruk/r/80-95-274805",
-      "summary": "Sennheiser kaster seg på trenden med åpne klips-ørepropper, men resultatet lever ikke opp til merkevarens rykte.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797231844.0
-    },
-    {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "SSB: Ingen rentekutt før neste høst",
-      "url": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637",
-      "summary": "Det kommer fram av konjunkturtendensene som Statistisk sentralbyrå (SSB) la fram tirsdag morgen. – Med utsikter til lavere prisvekst er rentetoppen trolig nådd. Vi venter likevel ikke det første rentekuttet før høsten 2027, når prisveksten har avtatt en god del, sier Thomas von Brasch i Statistisk sentralbyrå (SSB). Norges Bank satte opp styringsre",
-      "date_label": "14.12.2026",
-      "timestamp": 1797231689.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Why earthlings want new rules to keep companies from cluttering space",
-      "url": "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "As ever more satellites and debris clutter outer space, calls for stricter rules and regulations are growing. So what are companies and governments permitted to do in space? And what is forbidden?",
-      "date_label": "14.12.2026",
-      "timestamp": 1797226680.0
     }
   ]
 }
