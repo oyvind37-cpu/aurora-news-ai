@@ -1,27 +1,37 @@
 {
-  "generated": "2026-12-25T21:52:30.075283+00:00",
+  "generated": "2026-12-26T02:06:13.603052+00:00",
   "method": "extractive_rss_no_ai_generation",
   "notice": "Overskrifter og korte utdrag er hentet fra RSS. Ikke uavhengig faktaverifisert. Åpne originalkilden for full sammenheng.",
   "items": [
     {
-      "title": "Baren har sin høysesong i romjulen: – Veldig bra trøkk",
-      "source": "Avisa Oslo",
-      "url": "https://www.ao.no/the-good-knight-har-mye-folk-i-romjulen-pa-grunn-av-sjakk/v/80-128-122904",
-      "published": "2026-12-25T20:40:33+00:00",
-      "excerpt": "",
-      "evidence_type": "headline_only",
+      "title": "Hvis Stoltenberg skulle vist frem Nordre Aker, er dette stedet han ville tatt de med",
+      "source": "Nordre Aker Budstikke",
+      "url": "https://www.nab.no/hvis-stoltenberg-skulle-vist-frem-nordre-aker-er-dette-stedet-han-ville-tatt-de-med/s/80-143-53602",
+      "published": "2026-12-25T23:02:00+00:00",
+      "excerpt": "– Jeg er veldig glad i Brussel, men det var et helt annet liv. Det er ikke nært Nordmarka, for å si det sånn.",
+      "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "lokalt"
     },
     {
-      "title": "Kraftig brann ved politistasjon",
-      "source": "Avisa Oslo",
-      "url": "https://www.ao.no/kraftig-brann-ved-politistasjon/s/30-128-28533",
-      "published": "2026-12-25T19:10:18+00:00",
-      "excerpt": "Politiet har to hypoteser.",
+      "title": "Viviann løfter unge inn i arbeidslivet: – Føler at jeg blir litt mamma for dem",
+      "source": "Sagene Avis",
+      "url": "https://www.sageneavis.no/viviann-lofter-unge-inn-i-arbeidslivet-foler-at-jeg-blir-litt-mamma-for-dem/f/80-144-14790",
+      "published": "2026-12-25T23:01:00+00:00",
+      "excerpt": "Med et smittende smil hjelper Viviann ungdom ut i arbeidslivet. For henne er det ikke noe som heter «en dårlig dag på jobb». Nå er hun en av de fire finalistene til «Årets navn og ildsjel bydel Sagene».",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "lokalt"
+    },
+    {
+      "title": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
+      "source": "NRK",
+      "url": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954",
+      "published": "2026-12-25T22:27:04+00:00",
+      "excerpt": "Kort tid etter at julevåpenhvile mellom Russland og Ukraina tok slutt fredag kveld, ble det meldt om nye angrep mot Kyiv.",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "norge"
     },
     {
       "title": "Ukraina-flyktningen skal spille VM for Norge",
@@ -34,71 +44,61 @@
       "category": "norge"
     },
     {
-      "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
-      "source": "NRK",
-      "url": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
-      "published": "2026-12-25T20:35:24+00:00",
-      "excerpt": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld. Ifølge forsvarsminister Antti Häkkänen (Kok) ble det umiddelbart igangsatt en etterforskning av den mistenkte territoriale krenkelsen. – Vi tar den mistenkte territoriale krenkelsen alvorlig, og en etterforskning er igangsatt umiddelbart, sier forsvarsministeren i en",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "norge"
-    },
-    {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T21:15:05+00:00",
-      "excerpt": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "verden"
-    },
-    {
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T21:14:34+00:00",
-      "excerpt": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "published": "2026-12-26T02:03:46+00:00",
+      "excerpt": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "verden"
     },
     {
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "source": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T21:01:04+00:00",
-      "excerpt": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "verden"
-    },
-    {
-      "title": "UK homeless remain on streets despite PM’s festive pledge",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-      "published": "2026-12-25T20:56:10+00:00",
-      "excerpt": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "published": "2026-12-26T01:27:27+00:00",
+      "excerpt": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "verden"
     },
     {
-      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "2026-12-25T20:54:00+00:00",
-      "excerpt": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "verden"
-    },
-    {
-      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "title": "Israeli military officer tells class to shoot four-year-old children",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-      "published": "2026-12-25T20:51:52+00:00",
-      "excerpt": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+      "published": "2026-12-26T01:08:32+00:00",
+      "excerpt": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "verden"
+    },
+    {
+      "title": "Iranians mark Christmas amid war and economic hardship",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "published": "2026-12-26T01:01:03+00:00",
+      "excerpt": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "verden"
+    },
+    {
+      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+      "published": "2026-12-26T00:28:49+00:00",
+      "excerpt": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "verden"
+    },
+    {
+      "title": "King Charles warns of technology’s potential for harm in Christmas message",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+      "published": "2026-12-26T00:19:26+00:00",
+      "excerpt": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "verden"
