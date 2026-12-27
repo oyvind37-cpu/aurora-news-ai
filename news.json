@@ -1,23 +1,503 @@
 {
-  "updated": "2026-12-27T02:36:17.247072+00:00",
+  "updated": "2026-12-27T09:28:58.900870+00:00",
   "items": [
     {
-      "source": "The Guardian",
+      "source": "BBC World",
       "category": "verden",
       "topic": "annet",
-      "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-      "summary": "Appliance giant says ‘malicious script’ discovered on Christmas Day had been embedded on its websites since 1 September Get our breaking news email , free app or daily news podcast Credit card details of approximately 18,000 customers of appliance giant Electrolux may have been compromised by malicious code the company says was infecting its retail",
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "date_label": "27.12.2026",
-      "timestamp": 1798336637.0
+      "timestamp": 1798363083.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798362838.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Four killed in helicopter crash in Nepal",
+      "url": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798362720.0
     },
     {
       "source": "Al Jazeera English",
       "category": "verden",
       "topic": "annet",
-      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+      "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+      "summary": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798362030.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+      "summary": "The Italian goalkeeper's mistake against Newcastle was his sixth error that led directly to a goal this season.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798361783.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Sykkeltyven hadde ikke regnet med grepet fra den tyske turisten: – Lykkelig",
+      "url": "https://www.ao.no/sykkeltyven-hadde-ikke-regnet-med-grepet-fra-den-tyske-turisten-lykkelig/s/80-128-124398",
+      "summary": "Politiet rakk å redde dagen til en turist, like før han skulle reise ut av landet.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798361777.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+      "summary": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798361698.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Chohan to have surgery on facial fracture after team-mate collision",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
+      "summary": "English spinner Jafer Chohan will have surgery on a facial fracture after colliding with Sydney Sixers team-mate Lachlan Shaw during their men's Big Bash League game against Brisbane Heat.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798361111.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+      "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798361040.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "summary": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798360605.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Five WSL players we should all know about for 2027",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798360514.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798360391.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+      "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+      "summary": "UN migration agency says 5,000 people flee the town in a single day.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798359822.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798356379.0
+    },
+    {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
+      "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798356352.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+      "summary": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798355823.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Amerikansk gigakjede, «Oslo-pizza» og spicy thaimat. Disse stedene åpner i Oslo i 2027",
+      "url": "https://www.ao.no/nye-restauranter-apner-i-oslo-i-2027/v/80-128-122928",
+      "summary": "",
+      "date_label": "27.12.2026",
+      "timestamp": 1798355745.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "I dag skal sola skinne for første gang på to uker",
+      "url": "https://www.ao.no/i-dag-skal-sola-skinne-for-forste-gang-pa-to-uker/s/80-128-124356",
+      "summary": "Det milde, våte og tåkete gråværet har preget store deler av Østlandet de siste ukene.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798355649.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Trump has not lost his power to shape US politics",
+      "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+      "summary": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798355084.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+      "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, in response to a public outcry over animals in cages. The European comm",
+      "date_label": "27.12.2026",
+      "timestamp": 1798354846.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+      "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+      "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month. Martin Rolfe, the chief executive of National Air Traffic Services (Nats",
+      "date_label": "27.12.2026",
+      "timestamp": 1798354844.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "One killed as two trains collide in northern Egypt",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+      "summary": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
+      "date_label": "27.12.2026",
+      "timestamp": 1798354753.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+      "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+      "summary": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza's healthcare.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798354686.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798354097.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Stakk av fra politiet. Så smalt det",
+      "url": "https://www.ao.no/stakk-av-fra-politiet-sa-smalt-det/s/80-128-124350",
+      "summary": "Det gikk galt da bilen forsøkte å komme seg unna politiet.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798353605.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Politiet med oppfordring til bilfører med dårlig samvittighet: – Bare å ringe oss",
+      "url": "https://www.ao.no/politiet-med-oppfordring-til-bilforer-med-darlig-samvittighet-bare-a-ringe-oss/s/80-128-124347",
+      "summary": "Stakk fra stedet etter påkjørsel i en hektisk utelivsnatt for politiet.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798352713.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "'She's world class' - Greaves' stock continues to rise",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798352626.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798352502.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+      "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for ",
+      "date_label": "27.12.2026",
+      "timestamp": 1798352485.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+      "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798352220.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "The basketball player who has a whole tribe watching him",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
+      "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798352211.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+      "summary": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798351384.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "India news: Texas couple held over child sexual abuse",
+      "url": "https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798350840.0
+    },
+    {
+      "source": "NRK",
+      "category": "norge",
+      "topic": "annet",
+      "title": "To skutt og drept i Stockholm",
+      "url": "https://www.nrk.no/artikkel/to-skutt-og-drept-i-stockholm-1536996",
+      "summary": "To personer ble skutt og drept i Stockholm i natt.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798349665.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+      "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving ",
+      "date_label": "27.12.2026",
+      "timestamp": 1798348348.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+      "summary": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798347972.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "How the Gulf’s big bet on Trump turned into a costly gamble - CNN",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91eWdrZThOMWRmUlc3VkdyNEVObTBWaWd2ZUVrbW5TUnVxQk9jc3R5TGp4RmNnNGJtdElsUWRxb20tTVJjYlVMbDhsM1VFX0ZFdU53eFVFVmRtalRNSVVTOHhoNTF1akN1cmhNWVFvcWllc2FYa1Fv?oc=5",
+      "summary": "How the Gulf’s big bet on Trump turned into a costly gamble CNN",
+      "date_label": "27.12.2026",
+      "timestamp": 1798347682.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Japan’s yakuza are dying out. What replaces them could be far scarier - CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oNU40MjNUWS0tdWh5cjhXOFJRZHBYRHI3N0JzaDJDZjgyWWdLNWNFOXpnbEViNERLYnhweEsxN2NDUGlfbE93d1drREVGN1B5X3BxMURLQlZrYnl0bTJ5cGxxbVpMSHJKUXQ3SU5Ldm5ua2VxZEVOT1IzVWI?oc=5",
+      "summary": "Japan’s yakuza are dying out. What replaces them could be far scarier CNN",
+      "date_label": "27.12.2026",
+      "timestamp": 1798347620.0
+    },
+    {
+      "source": "Nordre Aker Budstikke",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Ildsjelen Christian vil ikke være ildsjel: – Sykt viktig å få frem at det er lagarbeid",
+      "url": "https://www.nab.no/ildsjelen-christian-vil-ikke-vare-ildsjel-sykt-viktig-a-fa-frem-at-det-er-lagarbeid/s/80-143-56106",
+      "summary": "Christian fulgte egentlig bare datteren til bandy. Nå er han en av klubbens absolutt ivrigste bidragsytere.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798347600.0
+    },
+    {
+      "source": "NRK",
+      "category": "norge",
+      "topic": "annet",
+      "title": "Cubas president: – Vi overgir oss ikke til USA",
+      "url": "https://www.nrk.no/artikkel/cubas-president-vi-overgir-oss-ikke-til-usa-1536995",
+      "summary": "Cubas president Miguel Díaz-Canel sier at landet hans ikke kommer til å overgi seg hvis USA skulle gå til angrep.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798347565.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "summary": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about ",
+      "date_label": "27.12.2026",
+      "timestamp": 1798345599.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798344661.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+      "summary": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798343734.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+      "summary": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798343045.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Cuba's president vows 'no surrender' as US tensions rise",
+      "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798342980.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Israel protest turns violent as new prime minister warns against incitement - CNN",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVvSHhxdnVvZ05BMFp1M2FSQVQ1Rzk3TnlyS19SM0xfTmVxZlJ1cm9sU25aV2VaTG12V25KaTh3OTFLR2cxVE9sSTZidTN1NXRkLUU1cGRRYmprYVBWTWtPNzdsUkxDeVpua1ZCY0FzWHlfUHdWZXBZay1VM1N3VUI2NjV0cmZHZDNLMzhB?oc=5",
+      "summary": "Israel protest turns violent as new prime minister warns against incitement CNN",
+      "date_label": "27.12.2026",
+      "timestamp": 1798341840.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798341700.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798341119.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+      "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798338637.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
       "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-      "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "summary": "Lebanon’s national carrier cancels 36 flights after Hezbollah supporters blocked roads to airport.",
       "date_label": "27.12.2026",
       "timestamp": 1798336424.0
     },
@@ -32,16 +512,6 @@
       "timestamp": 1798335424.0
     },
     {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-      "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for ",
-      "date_label": "27.12.2026",
-      "timestamp": 1798334903.0
-    },
-    {
       "source": "NRK",
       "category": "norge",
       "topic": "annet",
@@ -50,26 +520,6 @@
       "summary": "Ei kvinne og tre barn vart knivstukne og drepne i St. Petersburg andre juledag.",
       "date_label": "27.12.2026",
       "timestamp": 1798332667.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "date_label": "27.12.2026",
-      "timestamp": 1798332013.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "date_label": "27.12.2026",
-      "timestamp": 1798331921.0
     },
     {
       "source": "Al Jazeera English",
@@ -95,9 +545,9 @@
       "source": "Al Jazeera English",
       "category": "verden",
       "topic": "annet",
-      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "summary": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+      "summary": "Strikes on commercial shipping continue as Iran says vessels 'in prohibited zone' hit naval mines in key waterway.",
       "date_label": "27.12.2026",
       "timestamp": 1798329600.0
     },
@@ -137,7 +587,7 @@
       "topic": "annet",
       "title": "Demonstrasjonar mot Israels nye regjering",
       "url": "https://www.nrk.no/artikkel/demonstrasjonar-mot-israels-nye-regjering-1536993",
-      "summary": "Protestane mot Israels nye regjering, med Gadi Eisenkot som statsminister, held fram i Tel Aviv laurdag kveld.",
+      "summary": "Protestane mot Israels nye regjering heldt fram i Tel Aviv laurdag kveld etter oppmoding frå Nethanyahu.",
       "date_label": "26.12.2026",
       "timestamp": 1798327865.0
     },
@@ -180,26 +630,6 @@
       "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
       "date_label": "26.12.2026",
       "timestamp": 1798326403.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "How Europe’s security organisation narrowly avoided a breakdown",
-      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-      "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798326352.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798326193.0
     },
     {
       "source": "Avisa Oslo",
@@ -312,16 +742,6 @@
       "timestamp": 1798324626.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Who are Manchester United’s top five January transfer window targets?",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-      "summary": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798323597.0
-    },
-    {
       "source": "Avisa Oslo",
       "category": "lokalt",
       "topic": "annet",
@@ -342,54 +762,14 @@
       "timestamp": 1798322402.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Halal butchery in France faces online Islamophobic attacks",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-      "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798321493.0
-    },
-    {
       "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June - CNN",
+      "title": "Israel kills Hezbollah military chief in first major attack since Eisenkot took office - CNN",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5",
-      "summary": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June CNN",
+      "summary": "Israel kills Hezbollah military chief in first major attack since Eisenkot took office CNN",
       "date_label": "26.12.2026",
       "timestamp": 1798321104.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-      "summary": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "date_label": "26.12.2026",
-      "timestamp": 1798321044.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Poland and Finland report new Russian military airspace violations",
-      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
-      "date_label": "26.12.2026",
-      "timestamp": 1798320348.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
-      "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
-      "date_label": "26.12.2026",
-      "timestamp": 1798320111.0
     },
     {
       "source": "BBC Sport",
@@ -415,21 +795,21 @@
       "source": "CNN",
       "category": "verden",
       "topic": "annet",
+      "title": "Make time for the ‘sobremesa,’ the post-meal tradition that stops time from Mexico City to Buenos Aires - CNN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QdTd2OGhfZmxGSVFUeGhzYUFTR25GTVVUR0EybjRrWG9UUmluSDlRNk1FaG1VcE9uTE9fSUx3VVg1cE10Q1JpSXNNZFZYWFhjWlVrdEd2Rkd6SnBqMm51Sy1yX3VMOGFkaFZMSEJYUURTR291M3ZVcWJXLXZ5WE0?oc=5",
+      "summary": "Make time for the ‘sobremesa,’ the post-meal tradition that stops time from Mexico City to Buenos Aires CNN",
+      "date_label": "26.12.2026",
+      "timestamp": 1798318880.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
       "title": "US flexes military muscle amid talk of potential Cuba attack - CNN",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
       "summary": "US flexes military muscle amid talk of potential Cuba attack CNN",
       "date_label": "26.12.2026",
       "timestamp": 1798318201.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798318048.0
     },
     {
       "source": "BBC World",
@@ -457,7 +837,7 @@
       "topic": "annet",
       "title": "Israel hevder å ha drept Hizbollah-topp i Libanon",
       "url": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479",
-      "summary": "Den israelske hæren opplyser å ha drept en av lederne i Hizbollah-militsen, men har ikke navngitt vedkommende. Målet for det israelske angrepet var ifølge The Times of Israel Hizbollahs militære stabssjef Bilal Abu Issa. Lørdagens angrep var rettet mot Dohat al-Hoss, et boligområde sørøst for Beirut. Det er ikke bekreftet at Abu Issa ble drept i an",
+      "summary": "Den israelske hæren opplyser å ha drept en av lederne i Hizbollah-militsen, men har ikke navngitt vedkommende. Lørdagens angrep var rettet mot Dohat al-Hoss, et boligområde sørøst for Beirut. Hizbollah bekreftet angrepet et par timer senere, og at det var Abu Issa som ble drept. Han overtok som militær stabssjef i november 2025, da forgjengeren Hay",
       "date_label": "26.12.2026",
       "timestamp": 1798317213.0
     },
@@ -470,16 +850,6 @@
       "summary": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.",
       "date_label": "26.12.2026",
       "timestamp": 1798317000.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-      "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "date_label": "26.12.2026",
-      "timestamp": 1798316566.0
     },
     {
       "source": "CNN",
@@ -545,26 +915,6 @@
       "source": "BBC Sport",
       "category": "verden",
       "topic": "sport",
-      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798313683.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-      "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798313494.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
       "title": "Rotherham apologise after music played as fan treated",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
       "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
@@ -612,16 +962,6 @@
       "timestamp": 1798311841.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Can the US block China’s access to AI chips?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-      "summary": "Trump says he will sign a bill tightening export controls.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798311840.0
-    },
-    {
       "source": "BBC World",
       "category": "verden",
       "topic": "annet",
@@ -662,16 +1002,6 @@
       "timestamp": 1798311302.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798310652.0
-    },
-    {
       "source": "NRK",
       "category": "norge",
       "topic": "annet",
@@ -692,6 +1022,16 @@
       "timestamp": 1798309288.0
     },
     {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai - CNN",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTJtN1JuS3pTb19LNGZtX3lyNk9ZcG1FenZOaDhaTnFfZVRLWkFkSEdsOG1GX1JnRTB4dTU1cE9aUmIwb0kxcTZCRWJSMG12T3Y3dERmcU1Wc0FXTGx2ZUFLRE5lZFdoSE5odHE5dFJOMDhBU3lfSVRBaW4xQUFmZnd2akpndw?oc=5",
+      "summary": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai CNN",
+      "date_label": "26.12.2026",
+      "timestamp": 1798308103.0
+    },
+    {
       "source": "Nordre Aker Budstikke",
       "category": "lokalt",
       "topic": "annet",
@@ -700,16 +1040,6 @@
       "summary": "En rekke byggeprosjekter er på gang, her får du oversikt over planene.",
       "date_label": "26.12.2026",
       "timestamp": 1798308000.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-      "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798307687.0
     },
     {
       "source": "NRK",
@@ -732,16 +1062,6 @@
       "timestamp": 1798306744.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Peruvians fight on Christmas Day to settle disputes",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-      "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798305870.0
-    },
-    {
       "source": "BBC Sport",
       "category": "verden",
       "topic": "sport",
@@ -762,16 +1082,6 @@
       "timestamp": 1798305600.0
     },
     {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Dragons end 22-game losing streak against Cardiff",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Dragons strike late to end nightmare 22-game losing streak against rivals Cardiff at Rodney Parade in the United Rugby Championship.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798305304.0
-    },
-    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
@@ -780,36 +1090,6 @@
       "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv.",
       "date_label": "26.12.2026",
       "timestamp": 1798305000.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-      "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "date_label": "26.12.2026",
-      "timestamp": 1798304704.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798304129.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Garnacho wants to leave Villa in January - Emery",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798303899.0
     },
     {
       "source": "NRK",
@@ -852,22 +1132,12 @@
       "timestamp": 1798303500.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-      "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798303166.0
-    },
-    {
       "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "3 young children and a woman killed, 2 other children wounded in Florida apartment stabbing, police say - CNN",
+      "title": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show - CNN",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
-      "summary": "3 young children and a woman killed, 2 other children wounded in Florida apartment stabbing, police say CNN",
+      "summary": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show CNN",
       "date_label": "26.12.2026",
       "timestamp": 1798303110.0
     },
@@ -932,16 +1202,6 @@
       "timestamp": 1798301105.0
     },
     {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Bavuma battles before England dismiss South Africa for 247",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-      "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798301056.0
-    },
-    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
@@ -982,16 +1242,6 @@
       "timestamp": 1798300200.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-      "summary": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "date_label": "26.12.2026",
-      "timestamp": 1798299965.0
-    },
-    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
@@ -1010,6 +1260,16 @@
       "summary": "Alle fire er trygt på land.",
       "date_label": "26.12.2026",
       "timestamp": 1798298988.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Number 7 raised atop One Times Square ahead of New Year’s Eve - CNN",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZG42THpUWll5RjFOTWtqWWNra0hmdERrUjBWOThDRDJVQndhVWxwdmNESWFSeFYxQXlvUmZpQ2pwWWNCVm80Q0sxWkluU2VfNXlyeTB4ZEdUdlQwTjNWSHhvV0dIcDJKOEhlR2FuSDBsaVNnY2wyOFRoazJ2TjdIMzZTcVlGTWF3NFdKNFhoX1JaQno5Mnc?oc=5",
+      "summary": "Number 7 raised atop One Times Square ahead of New Year’s Eve CNN",
+      "date_label": "26.12.2026",
+      "timestamp": 1798298640.0
     },
     {
       "source": "BBC World",
@@ -1132,6 +1392,16 @@
       "timestamp": 1798293600.0
     },
     {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "I found the 20 best after-Christmas deals from Amazon’s holiday sale - CNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLXpwems0NmRZaGtnTmxOYnFiMU9GX2txS3BDbDJMbW45RUtjOWVhWmtVUFNPR0tJUzR6WTRQVEh0LUlpNUt5SWhHRHU4LUZUaVo3eEw1V3hmaWtaNUNQZHA4YTJkTlZWVFhRS3Yxb3VIbXBNWWRYTFZZcmJnZUJKSjdWMVNOWWs?oc=5",
+      "summary": "I found the 20 best after-Christmas deals from Amazon’s holiday sale CNN",
+      "date_label": "26.12.2026",
+      "timestamp": 1798293060.0
+    },
+    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
@@ -1140,16 +1410,6 @@
       "summary": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.",
       "date_label": "26.12.2026",
       "timestamp": 1798292820.0
-    },
-    {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Dokumentet avslører gigantkjedens planer på kjøpesenteret",
-      "url": "https://www.ao.no/dokumentet-avslorer-gigantkjedens-planer-pa-kjopesenteret/s/80-128-123864",
-      "summary": "Det har lenge vært noe på gang, uten at kjeden ville bekrefte. Nå skal ombyggingen snart i gang.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798292381.0
     },
     {
       "source": "CNN",
@@ -1202,16 +1462,6 @@
       "timestamp": 1798287029.0
     },
     {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Innbrudd hos Kongen Marina: – Kasser brutt opp og pengene tatt",
-      "url": "https://www.ao.no/innbrudd-hos-kongen-marina-kasser-brutt-opp-og-pengene-tatt/s/30-128-28557",
-      "summary": "Både kontanter og sigarettpakker skal ha blitt stjålet fra restauranten.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798286979.0
-    },
-    {
       "source": "The Guardian",
       "category": "verden",
       "topic": "annet",
@@ -1240,16 +1490,6 @@
       "summary": "Politiet har mottatt flere telefoner om biler som har sklidd av veien.",
       "date_label": "26.12.2026",
       "timestamp": 1798285650.0
-    },
-    {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Skriver verdenshistorie i Oslo: Gjør hele taket om til gigant-lerret",
-      "url": "https://www.ao.no/skriver-verdenshistorie-i-oslo-gjor-hele-taket-om-til-gigant-lerret/s/80-128-122553",
-      "summary": "– Jeg lover å spise capsen min med bearnaisesaus og en flaske Chianti hvis ikke dette slår an, sier produsenten.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798285369.0
     },
     {
       "source": "NRK",
@@ -1432,46 +1672,6 @@
       "timestamp": 1798278025.0
     },
     {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists - CNN",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTDNzRVc0Ml9Lc1ZmcG1uRnJaQ3h1b2pMaU5NbVNHSGVzZF9PUlh2Q1ZGNjc1ZEN5bVczUFBiT2tpOVZyVnkxdllldUtsMDJ1MTRBODV1ODJPWjV5NW5TVWswazdvUG1IWndJTkZGRzZ4ODhWekNOcURYUWVmcjlrNzNIdVIwN1l6RDNqRGpfSQ?oc=5",
-      "summary": "Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists CNN",
-      "date_label": "26.12.2026",
-      "timestamp": 1798277091.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "New heart disease guidelines change how doctors calculate risk — and how you can lower it - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGVPNXd6OHN2WFY4bGk3YWxMcU16X2EtbGt2QVlVVEJKbUlnVzczc3VWV0JHcmtNdTJqZ1B3QWxPdGc1Q3RmaHNxem5uZ2pqUnBTY2RFUHJkS2s5QVd2a3ozUWc2X1l5Ymlqb3hXSVlTY25Jak8yeExrTTdRVmFtOHhFVQ?oc=5",
-      "summary": "New heart disease guidelines change how doctors calculate risk — and how you can lower it CNN",
-      "date_label": "26.12.2026",
-      "timestamp": 1798275622.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested in her murder - CNN",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14MThCdE5Pd2ZrXy1ZLVVPdXJ1UHJVdXM5SzdIaFdvRHYtZC1lLU5ycmw0ZFN3eW1mcjdpdmRNNUtOV2RCUGxHbFZpenZpUXZFTWtYTFRpS3RVYjVONWc3MWlua2hVNnUzQWpxNEVSYjVkYXFlZEE?oc=5",
-      "summary": "A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested in her murder CNN",
-      "date_label": "26.12.2026",
-      "timestamp": 1798275620.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
-      "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798275195.0
-    },
-    {
       "source": "The Guardian",
       "category": "verden",
       "topic": "annet",
@@ -1512,16 +1712,6 @@
       "timestamp": 1798272016.0
     },
     {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Fire at retirement home in Brazil leaves several dead",
-      "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "At least 14 people were killed and several others were injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798272000.0
-    },
-    {
       "source": "BBC Sport",
       "category": "verden",
       "topic": "sport",
@@ -1530,16 +1720,6 @@
       "summary": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
       "date_label": "26.12.2026",
       "timestamp": 1798271679.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Iran: Victims without justice one year after protests",
-      "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798270800.0
     },
     {
       "source": "The Guardian",
@@ -1560,16 +1740,6 @@
       "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad b",
       "date_label": "26.12.2026",
       "timestamp": 1798269327.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
-      "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798268940.0
     },
     {
       "source": "BBC World",
@@ -1612,26 +1782,6 @@
       "timestamp": 1798261800.0
     },
     {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
-      "summary": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China CNN",
-      "date_label": "26.12.2026",
-      "timestamp": 1798261544.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "It’s getting crowded for humans and wildlife. These communities are learning to be better neighbors - CNN",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYktYdDlVV1ROaHVPRXZPWTNMXzFmaU5yZlVMWUw1Wm01T1BYT3lCT1p1Q0JKTElwSkJyZXU5ZjVFZFpjRlhhNkNvRXR5WkVnbTBma3ExcGhLT3psYUVfM0lmMmJ0UGZnOENnd1laajRlTHozOW1VcVZPSVFZZGRPSF9scHBJakpQN1VOOVhzZw?oc=5",
-      "summary": "It’s getting crowded for humans and wildlife. These communities are learning to be better neighbors CNN",
-      "date_label": "26.12.2026",
-      "timestamp": 1798261282.0
-    },
-    {
       "source": "NRK",
       "category": "norge",
       "topic": "annet",
@@ -1652,16 +1802,6 @@
       "timestamp": 1798261200.0
     },
     {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "India news: Coal mine blast in Meghalaya kills 8",
-      "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798260960.0
-    },
-    {
       "source": "The Guardian",
       "category": "verden",
       "topic": "annet",
@@ -1670,16 +1810,6 @@
       "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to bec",
       "date_label": "26.12.2026",
       "timestamp": 1798258329.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "US warship spotted off the coast of Cuba - CNN",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Dem9Bd0lkemJMYVU4ZzlaZ2dUd0FqXzVSVVhSelBXRDFWbkltUndHcnd2d3BURVJQRk5uSjFscHlJNG9Cd18xMkpFS1UxUEhUeTEtYVRzU1VkZzZGTVpoNVpqSGpDQVVmQkZxSVp3NE02cDhTZkpn?oc=5",
-      "summary": "US warship spotted off the coast of Cuba CNN",
-      "date_label": "26.12.2026",
-      "timestamp": 1798257701.0
     },
     {
       "source": "BBC World",
@@ -1692,16 +1822,6 @@
       "timestamp": 1798257018.0
     },
     {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave large swaths without water, power - CNN",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY19QWEZZaFFnNlJXSERKX3RJUUJsOFZ6WUhrMl9ocEN0RXllY0hzeHJacFctbEdMblZEd0ZNcVhzTDdtLU52bVRCcHlBb2E5elFMVmJwdl9yQXlwLTE0R0JtV1FLc2FBblBpZEdZUzZzV3FBZjM0X2MzMkpFNkEtaEZNWmFwdUlVV19BRA?oc=5",
-      "summary": "Zelensky warns of more Russian attacks after strikes on Kyiv leave large swaths without water, power CNN",
-      "date_label": "26.12.2026",
-      "timestamp": 1798256580.0
-    },
-    {
       "source": "NRK",
       "category": "norge",
       "topic": "annet",
@@ -1710,16 +1830,6 @@
       "summary": "Minst 13 døde og flere ble skadd i brann på sykehjem i Brasil.",
       "date_label": "26.12.2026",
       "timestamp": 1798256193.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Ecuador floods and landslides kill at least 17",
-      "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798254540.0
     },
     {
       "source": "NRK",
@@ -1792,16 +1902,6 @@
       "timestamp": 1798239660.0
     },
     {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully i",
-      "date_label": "25.12.2026",
-      "timestamp": 1798239297.0
-    },
-    {
       "source": "NRK",
       "category": "norge",
       "topic": "annet",
@@ -1820,16 +1920,6 @@
       "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
       "date_label": "25.12.2026",
       "timestamp": 1798232464.0
-    },
-    {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
-      "url": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
-      "summary": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld. Ifølge forsvarsminister Antti Häkkänen (Kok) ble det umiddelbart igangsatt en etterforskning av den mistenkte territoriale krenkelsen. – Vi tar den mistenkte territoriale krenkelsen alvorlig, og en etterforskning er igangsatt umiddelbart, sier forsvarsministeren i en",
-      "date_label": "25.12.2026",
-      "timestamp": 1798230924.0
     },
     {
       "source": "BBC World",
@@ -1878,16 +1968,6 @@
       "title": "Det nye butikknavnets opphav er trolig akkurat det du mistenker: – Det kommer mange ungdommer",
       "url": "https://www.sageneavis.no/det-nye-butikknavnets-opphav-er-trolig-akkurat-det-du-mistenker-det-kommer-mange-ungdommer/s/80-144-16377",
       "summary": "Butikklokalet i Uelands gate har fått ny eier og et helt nytt uttrykk. Navnet stammer fra en internettrend som har tatt av blant ungdom.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798221600.0
-    },
-    {
-      "source": "Nordre Aker Budstikke",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Se de dyreste boligsalgene i Nordre Aker 2026 – barberte prisen med 23,5 millioner",
-      "url": "https://www.nab.no/se-de-dyreste-boligsalgene-i-nordre-aker-2026-barberte-prisen-med-23-5-millioner/s/80-143-54721",
-      "summary": "52 av boligene som ble solgt i bydelen gikk over 20 millioner kroner.",
       "date_label": "25.12.2026",
       "timestamp": 1798221600.0
     },
@@ -1962,16 +2042,6 @@
       "timestamp": 1798207280.0
     },
     {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social media ban, but the end of the year being dominated b",
-      "date_label": "25.12.2026",
-      "timestamp": 1798207254.0
-    },
-    {
       "source": "The Guardian Technology",
       "category": "verden",
       "topic": "teknologi",
@@ -1980,16 +2050,6 @@
       "summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio. Kendall Byrd and his colleagues at startup Caddi",
       "date_label": "25.12.2026",
       "timestamp": 1798200053.0
-    },
-    {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "Mistenker at russisk fly krenka grensa til Finland",
-      "url": "https://www.nrk.no/artikkel/mistenker-at-russisk-fly-krenka-grensa-til-finland-1536934",
-      "summary": "Skjer to dagar etter at missil blei skote ned over Finland.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798196165.0
     },
     {
       "source": "Deutsche Welle",
@@ -2082,16 +2142,6 @@
       "timestamp": 1798158148.0
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798154066.0
-    },
-    {
       "source": "Sagene Avis",
       "category": "lokalt",
       "topic": "annet",
@@ -2120,16 +2170,6 @@
       "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
       "date_label": "24.12.2026",
       "timestamp": 1798147864.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798142036.0
     },
     {
       "source": "The Guardian Technology",
@@ -2360,46 +2400,6 @@
       "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
       "date_label": "24.12.2026",
       "timestamp": 1798070946.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Steinmeier: German democracy 'stronger than some believe'",
-      "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is \"stronger\" than some might think.",
-      "date_label": "23.12.2026",
-      "timestamp": 1798067040.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in B",
-      "date_label": "23.12.2026",
-      "timestamp": 1798059341.0
-    },
-    {
-      "source": "BBC Entertainment",
-      "category": "verden",
-      "topic": "underholdning",
-      "title": "BBC appeals to UN against Iran after being called 'military target'",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-      "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
-      "date_label": "23.12.2026",
-      "timestamp": 1798057042.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
-      "url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a \"remigration coordination office.\" Not all of its proposals are feasible, but challenging them in court could be a problem.",
-      "date_label": "23.12.2026",
-      "timestamp": 1798053480.0
     }
   ]
 }
