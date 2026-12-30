@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:16:23.571431+00:00",
+  "generated": "2026-12-30T03:40:09.204510+00:00",
   "method": "extractive_rss_no_ai_generation",
   "notice": "Overskrifter og korte utdrag er hentet fra RSS. Ikke uavhengig faktaverifisert. Åpne originalkilden for full sammenheng.",
   "items": [
@@ -24,9 +24,19 @@
       "category": "lokalt"
     },
     {
-      "title": "VM-sensasjonen ute – Cor Dekker tapte mot Luke Littler",
+      "title": "Advarer om nye missilangrep i Ukraina",
       "source": "NRK",
-      "url": "https://www.nrk.no/artikkel/vm-sensasjonen-ute-cor-dekker-tapte-mot-luke-littler-1537202",
+      "url": "https://www.nrk.no/artikkel/advarer-om-nye-missilangrep-i-ukraina-1537205",
+      "published": "2026-12-30T00:31:00+00:00",
+      "excerpt": "Flere skal ha blitt såret i et tidligere luftangrep mot Kyiv natt til onsdag.",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "norge"
+    },
+    {
+      "title": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
+      "source": "NRK",
+      "url": "https://www.nrk.no/artikkel/sensasjonen-presset-verdenseneren-han-har-hatt-en-fantastisk-turnering-1537202",
       "published": "2026-12-29T22:57:12+00:00",
       "excerpt": "Det norske darteventyret sa stopp i fjerde runde.",
       "evidence_type": "rss_excerpt",
@@ -34,71 +44,61 @@
       "category": "norge"
     },
     {
-      "title": "Frustrert Haaland fikk drakten revet i stykker: – Han er noe for seg selv",
-      "source": "NRK",
-      "url": "https://www.nrk.no/artikkel/frustrert-haaland-fikk-drakten-revet-i-stykker-han-er-noe-for-seg-selv-1537200",
-      "published": "2026-12-29T22:08:03+00:00",
-      "excerpt": "Erling Braut Haaland (26) havnet i fokus flere ganger da Manchester City slet voldsomt borte mot Everton tirsdag kveld.",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "norge"
-    },
-    {
-      "title": "Leeds in dreamland as Farke 'inspired' by 'massive club'",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T23:12:26+00:00",
-      "excerpt": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T03:31:51+00:00",
+      "excerpt": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "verden"
     },
     {
-      "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
-      "published": "2026-12-29T23:05:41+00:00",
-      "excerpt": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police investigating the incident. Emergency services were called to the northbo",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T03:24:29+00:00",
+      "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "verden"
     },
     {
-      "title": "Anette (68) har rocka, flørta og elsket dypt: – Det var helt fantastisk",
-      "source": "Sagene Avis",
-      "url": "https://www.sageneavis.no/anette-68-har-rocka-florta-og-elsket-dypt-det-var-helt-fantastisk/f/80-144-14902",
-      "published": "2026-12-29T23:01:00+00:00",
-      "excerpt": "Selv om hjertet fylles av barn og barnebarn, forsvinner ikke behovet for nærhet og romantikk. Nå er Anette (68) klar for å lete etter den store kjærligheten i NRKs nye realityserie.",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "lokalt"
-    },
-    {
-      "title": "Se hvem som ligger på inntektstoppen på Grefsen",
-      "source": "Nordre Aker Budstikke",
-      "url": "https://www.nab.no/se-hvem-som-ligger-pa-inntektstoppen-pa-grefsen/s/80-143-58663",
-      "published": "2026-12-29T23:01:00+00:00",
-      "excerpt": "Det er et høyt gap mellom den rikeste og nest rikeste på formuetoppen.",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "lokalt"
-    },
-    {
-      "title": "Everton left to rue missed chances in goalless draw against Man City",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T22:58:30+00:00",
-      "excerpt": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickenson Stadium, as the Premier League match between the two sides finishes goalless.",
+      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+      "published": "2026-12-30T02:59:33+00:00",
+      "excerpt": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "verden"
     },
     {
-      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T22:32:54+00:00",
-      "excerpt": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "published": "2026-12-30T02:30:36+00:00",
+      "excerpt": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "verden"
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T02:28:36+00:00",
+      "excerpt": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "verden"
+    },
+    {
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "published": "2026-12-30T02:19:40+00:00",
+      "excerpt": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "verden"
