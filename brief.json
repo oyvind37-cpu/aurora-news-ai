@@ -1,8 +1,18 @@
 {
-  "generated": "2026-12-31T00:05:44.709805+00:00",
+  "generated": "2026-12-31T06:26:51.238547+00:00",
   "method": "extractive_rss_no_ai_generation",
   "notice": "Overskrifter og korte utdrag er hentet fra RSS. Ikke uavhengig faktaverifisert. Åpne originalkilden for full sammenheng.",
   "items": [
+    {
+      "title": "Se de mest leste sakene gjennom 2026 – fikk du med deg disse?",
+      "source": "Nordre Aker Budstikke",
+      "url": "https://www.nab.no/se-de-mest-leste-sakene-gjennom-2026-fikk-du-med-deg-disse/s/80-143-59431",
+      "published": "2026-12-31T05:00:00+00:00",
+      "excerpt": "I løpet av året har vi i Nordre Aker Budstikke skrevet flere tusen saker. Dette er noen av de mest populære!",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "lokalt"
+    },
     {
       "title": "T-banen utsatt for omfattende hærverk: – Blir anmeldt",
       "source": "Avisa Oslo",
@@ -14,91 +24,81 @@
       "category": "lokalt"
     },
     {
-      "title": "Raser mot eiendomsgigantens julebeskjed til leietakerne: – Helt hjerterått",
-      "source": "Avisa Oslo",
-      "url": "https://www.ao.no/raser-mot-thon-eiendoms-julebrev-til-leietakerne-i-ruselokkveien-60-helt-hjerteratt/s/80-128-124950",
-      "published": "2026-12-30T23:02:00+00:00",
-      "excerpt": "Thon Eiendom blir anklaget for å ødelegge jula til beboerne. Selv svarer de ikke på kritikken på grunn av juleferie.",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "lokalt"
-    },
-    {
-      "title": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
+      "title": "Al Jazeera: TV-fotograf drept i Sudan",
       "source": "NRK",
-      "url": "https://www.nrk.no/artikkel/raknet-fullstendig-etter-utvisning-odelegger-for-laget-1537280",
-      "published": "2026-12-30T22:17:43+00:00",
-      "excerpt": "Mot Liverpool hadde Aston Villa full kontroll. Men noen sekunders hodemist fra Aston-Villa-stopperen ble til slutt skjebnesvangert.",
+      "url": "https://www.nrk.no/nyheter/al-jazeera_-tv-fotograf-drept-i-sudan-1.18099100",
+      "published": "2026-12-31T01:45:15+00:00",
+      "excerpt": "TV-fotografen Al-Tayeb Hassan er drept i et angrep i Sudan, melder nyhetskanalen Al Jazeera. Hassan ble drept i et droneangrep på et hotell i byen Gedaref, sørøst i Sudan, melder kanalen. Det har vært sammenstøt de siste dagene nær grensebyen Gallabat, melder AFP. Det har vært borgerkrig i Sudan mellom militsgruppen RSF og den sudaneniske hæren sid",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "norge"
     },
     {
-      "title": "Fikk oppdrettsanlegg til jul: – En stor sorg",
+      "title": "Flere biler i brann ved bilbutikk",
       "source": "NRK",
-      "url": "https://www.nrk.no/artikkel/fikk-oppdrettsanlegg-til-jul-en-stor-sorg-1537075",
-      "published": "2026-12-30T21:20:58+00:00",
-      "excerpt": "Få oppdrettsklager fører fram. Mens Ingjerd Sigmundstad Nicolaysen fremdeles venter på svar, fikk hun ny utsikt fra barndomshjemmet.",
+      "url": "https://www.nrk.no/artikkel/flere-biler-i-brann-ved-bilbutikk-1537284",
+      "published": "2026-12-31T00:16:30+00:00",
+      "excerpt": "Minst syv biler tok fyr på Flatåsen i Trondheim natt til torsdag, opplyser politiet til NRK.",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "norge"
     },
     {
-      "title": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
-      "source": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T23:56:58+00:00",
-      "excerpt": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "verden"
-    },
-    {
-      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T23:56:42+00:00",
-      "excerpt": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "verden"
-    },
-    {
-      "title": "Humphries powers into last eight, Joyce wins thriller",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T23:55:49+00:00",
-      "excerpt": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "verden"
-    },
-    {
-      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T23:45:38+00:00",
-      "excerpt": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
-      "evidence_type": "rss_excerpt",
-      "verification": "source_attributed_not_independently_verified",
-      "category": "verden"
-    },
-    {
-      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-      "published": "2026-12-30T23:29:19+00:00",
-      "excerpt": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+      "published": "2026-12-31T06:24:18+00:00",
+      "excerpt": "Brazil’s president dismisses US claims about Cuba’s drone programme",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "verden"
     },
     {
-      "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+      "title": "Cricketer Woakes among New Year Honours recipients",
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T23:21:24+00:00",
-      "excerpt": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
+      "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T06:21:54+00:00",
+      "excerpt": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "verden"
+    },
+    {
+      "title": "California storm forces historic Rose Parade postponement",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "2026-12-31T06:20:00+00:00",
+      "excerpt": "A powerful storm bringing heavy rain, strong winds and flood risks has forced organisers to postpone the iconic New Year's Day parade for the first time in its history.",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "verden"
+    },
+    {
+      "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
+      "published": "2026-12-31T06:18:30+00:00",
+      "excerpt": "Australian leader Joel Jammal denies claims it was never an official chapter of US organisation founded by the late Charlie Kirk, as accusations fly over Israel Get our breaking news email , free app or daily news podcast The Australian chapter of the rightwing activist group Turning Point has been disavowed by its new US leader, who claims there w",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "verden"
+    },
+    {
+      "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+      "source": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T06:03:37+00:00",
+      "excerpt": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
+      "evidence_type": "rss_excerpt",
+      "verification": "source_attributed_not_independently_verified",
+      "category": "verden"
+    },
+    {
+      "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+      "published": "2026-12-31T06:01:34+00:00",
+      "excerpt": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
       "evidence_type": "rss_excerpt",
       "verification": "source_attributed_not_independently_verified",
       "category": "verden"
