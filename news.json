@@ -1,25 +1,575 @@
 {
-  "updated": "2027-01-02T03:38:31.391484+00:00",
+  "updated": "2027-01-02T10:52:42.078582+00:00",
   "items": [
     {
-      "source": "Al Jazeera English",
+      "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
-      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-      "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+      "title": "US, Israel launch new strikes on Iran as Tehran retaliates",
+      "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.",
       "date_label": "02.01.2027",
-      "timestamp": 1798858039.0
+      "timestamp": 1798886400.0
+    },
+    {
+      "source": "NRK",
+      "category": "norge",
+      "topic": "annet",
+      "title": "Minst 850 nordmenn oppholder seg i Midtøsten – UD advarer om at situasjonen kan endre seg",
+      "url": "https://www.nrk.no/nyheter/minst-850-nordmenn-oppholder-seg-i-midtosten-_-ud-advarer-om-at-situasjonen-kan-endre-seg-1.18099269",
+      "summary": "Utenriksdepartementet har rundt 850 nordmenn registrert i Midtøsten. UD advarer om at situasjonen kan endre seg og ber folk om å registrere seg i appen reiseklar. – Det er rundt 850 registrerte nordmenn i regionen. Flest registrerte er det i De forente arabiske emirater, sier underdirektør Helene Sandbu Ryeng i kommunikasjonsenheten ved Utenriksdep",
+      "date_label": "02.01.2027",
+      "timestamp": 1798885959.0
+    },
+    {
+      "source": "NRK",
+      "category": "norge",
+      "topic": "annet",
+      "title": "Barth Eide: Svært bekymret for utviklingen",
+      "url": "https://www.nrk.no/nyheter/barth-eide_-svaert-bekymret-for-utviklingen-1.18099268",
+      "summary": "– Opptrappingen av krigen mellom USA, Israel og Iran vil gjøre situasjonen i regionen enda alvorligere, sier utenriksminister Espen Barth Eide. Han sier problemene knyttet til Hormuzstredet og til Irans atomprogram må løses gjennom forhandlinger. – Jeg oppfordrer partene til å deeskalere situasjonen og til å inngå i reelle forhandlinger, slik også ",
+      "date_label": "02.01.2027",
+      "timestamp": 1798884445.0
+    },
+    {
+      "source": "NRK",
+      "category": "norge",
+      "topic": "annet",
+      "title": "Norsk løpar i tårer etter fiasko: Sverige knuste alle igjen",
+      "url": "https://www.nrk.no/artikkel/norsk-lopar-i-tarer-etter-fiasko-sverige-knuste-alle-igjen-1537403",
+      "summary": "To norske løparar har brote Tour de Ski.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798884130.0
     },
     {
       "source": "Al Jazeera English",
       "category": "verden",
       "topic": "annet",
-      "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-      "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+      "title": "As US, Israel resume strikes on Iran, what happens next?",
+      "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "summary": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
       "date_label": "02.01.2027",
-      "timestamp": 1798857818.0
+      "timestamp": 1798884045.0
+    },
+    {
+      "source": "BBC Politics",
+      "category": "verden",
+      "topic": "politikk",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798883822.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Colombia’s president says strike on drug trafficking group kills 31",
+      "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+      "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798883293.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+      "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798883028.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798882412.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Brighton vs Manchester United LIVE: Premier League",
+      "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+      "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798882370.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+      "summary": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798881967.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Germany news: Industry expects surge in electric vehicle sales",
+      "url": "https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Germany's auto industry forecasts a 31% rise in electric car registrations in 2027. Meanwhile, after new US-Israeli strikes on Iran, Berlin has warned against further escalation. DW has the latest.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798881600.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Iran pledges military response after new US-Israel attacks on key officials",
+      "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+      "summary": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798880592.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them to rest with airstrikes on Cuba",
+      "date_label": "02.01.2027",
+      "timestamp": 1798880495.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+      "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+      "summary": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798880270.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+      "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798879920.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+      "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798879727.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+      "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+      "summary": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798879368.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+      "summary": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+      "date_label": "02.01.2027",
+      "timestamp": 1798879022.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+      "summary": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798878760.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+      "summary": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798877586.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "January transfer window 2027: Targets, clubs, dates and more",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+      "summary": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798877413.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+      "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+      "summary": "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?",
+      "date_label": "02.01.2027",
+      "timestamp": 1798877345.0
+    },
+    {
+      "source": "NRK",
+      "category": "norge",
+      "topic": "annet",
+      "title": "Kvinne angripen med kniv på Jessheim",
+      "url": "https://www.nrk.no/artikkel/kvinne-angripen-med-kniv-pa-jessheim-1537400",
+      "summary": "Ei tjukk jakke skal ha hindra at ho blei fysisk skadd, ifølgje politiet.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798877029.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+      "summary": "Belarusian world number three Sabalenka is preparing to defend her title at the WTA 500 Brisbane International.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798877000.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+      "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+      "summary": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798876871.0
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "verden",
+      "topic": "annet",
+      "title": "India news: Modi calls for de-escalation amid renewed Iran war",
+      "url": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "PM Narendra Modi called for restrain as a conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798876800.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Littler 'might not' play in 2027 Premier League",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
+      "summary": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798876765.0
+    },
+    {
+      "source": "NRK",
+      "category": "norge",
+      "topic": "annet",
+      "title": "USAs ambassade i Saudi-Arabia i brann etter angrep",
+      "url": "https://www.nrk.no/nyheter/usas-ambassade-i-saudi-arabia-i-brann-etter-angrep-1.18099262",
+      "summary": "USAs ambassade i Saudi-Arabias hovedstad Riyadh er rammet av droner, opplyser vestlige diplomater til nyhetsbyrået AFP. Ambassaden står i brann etter at den er truffet minst to ganger, ifølge SVT. Samtidig melder det irakiske militæret at USAs ambassade i Bagdad ble utsatt for fem droneangrep lørdag morgen. Ingen personer skal være skadd, melder Wa",
+      "date_label": "02.01.2027",
+      "timestamp": 1798876724.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+      "summary": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798876655.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "Striden fortsetter år etter år. Nå har naboene fått nok av utestedene: – Er dette virkelig greit?",
+      "url": "https://www.ao.no/striden-fortsetter-ar-etter-ar-na-har-naboene-fatt-nok-av-utestedene-er-dette-virkelig-greit/s/80-128-116092",
+      "summary": "Helt siden åpningen har to populære utesteder vegg i vegg i Bjørvika slitt med naboklager.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798875958.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+      "summary": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798875624.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Babysitters & nappy-changing owner - England captain's rugby return",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Eleven weeks after giving birth to her daughter, Zoe Stratford is preparing to make her return to rugby - and make her Sale Sharks debut in the process.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798875060.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+      "summary": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798874027.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+      "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+      "summary": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798873226.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+      "summary": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798873206.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Raducanu helps GB win on her return from injury",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798873167.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Trump wants all of Latin America to do as he says",
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+      "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798872913.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798872792.0
+    },
+    {
+      "source": "Avisa Oslo",
+      "category": "lokalt",
+      "topic": "annet",
+      "title": "God morgen, Oslo!",
+      "url": "https://www.ao.no/god-morgen-oslo/s/80-128-128885",
+      "summary": "Hverdagen er heldigvis utsatt til 4. januar.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798872362.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "The sidearm men - meet England's secret weapons",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+      "summary": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798872080.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798871828.0
+    },
+    {
+      "source": "BBC Sport",
+      "category": "verden",
+      "topic": "sport",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798871611.0
+    },
+    {
+      "source": "BBC Politics",
+      "category": "verden",
+      "topic": "politikk",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798869682.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+      "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798869679.0
+    },
+    {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+      "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+      "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer holiday; the first kill by a humanoid robot; and a US president impervious ",
+      "date_label": "02.01.2027",
+      "timestamp": 1798869643.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+      "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798869573.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Why did Trump attack Iran now?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+      "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+      "date_label": "02.01.2027",
+      "timestamp": 1798868856.0
+    },
+    {
+      "source": "Al Jazeera English",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+      "summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798868263.0
+    },
+    {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The opener of the latest series has attracted positive reviews from critics.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798867649.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "A new state-funded film in Russia is a hit with Putin but even state media says it sanitizes history - CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wV1ZiTlp6eHNhcVFYNzFQQS0yb3hCd2FBV1J6WnBleXA4cjRFTmdLQk9XMGFBV21pak9nZ193VVh5VkY2Y1I0b1FpcUJJVnR2NUNscUk5ZVo0YWthTDhmTTlYeEpSVmJoX09tVGpTc19SejRyTlFDSzgzbw?oc=5",
+      "summary": "A new state-funded film in Russia is a hit with Putin but even state media says it sanitizes history CNN",
+      "date_label": "02.01.2027",
+      "timestamp": 1798866080.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+      "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 44C and heatwave warnings in place across western and northern Australia, while tropical lows develop",
+      "date_label": "02.01.2027",
+      "timestamp": 1798864973.0
+    },
+    {
+      "source": "NRK",
+      "category": "norge",
+      "topic": "annet",
+      "title": "Iranske medier: Iransk sjefforhandler er drept",
+      "url": "https://www.nrk.no/nyheter/iranske-medier_-iransk-sjefforhandler-er-drept-1.18099243",
+      "summary": "Flere iranske medier, inkludert Mehr, Tasnim og Rajanews melder at den iranske sjefforhandleren Ali Bagheri Kani er død. Kani var også visegeneralsekretær i Irans øverste nasjonale sikkerhetsråd. Mellom 2021 og 2024 var han viseutenriksminister for politiske saker og ledet Irans delegasjon i forhandlingene om den iranske atomavtalen i Wien. Kani va",
+      "date_label": "02.01.2027",
+      "timestamp": 1798863303.0
+    },
+    {
+      "source": "The Guardian",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+      "summary": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Ira",
+      "date_label": "02.01.2027",
+      "timestamp": 1798861926.0
+    },
+    {
+      "source": "NRK",
+      "category": "norge",
+      "topic": "annet",
+      "title": "Trump sier Irans øverste leder var mål for angrepet natt til lørdag",
+      "url": "https://www.nrk.no/nyheter/trump-sier-irans-overste-leder-var-mal-for-angrepet-natt-til-lordag-1.18099238",
+      "summary": "USAs president sier til New York Times at ett av målene for angrepet mot Iran natt til lørdag var et møte der landets øverste leder skulle delta. Irans øverste leder er Mojtaba Khamenei. Khamenei ble utpekt som ny leder i Iran i mars i fjor. I tillegg til Khamenei, skulle også lederen for den iranske revolusjonsgarden delta på møtet, ifølge Trump.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798861680.0
+    },
+    {
+      "source": "CNN",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5",
+      "summary": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say CNN",
+      "date_label": "02.01.2027",
+      "timestamp": 1798860600.0
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "annet",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798860533.0
     },
     {
       "source": "NRK",
@@ -32,34 +582,34 @@
       "timestamp": 1798857353.0
     },
     {
+      "source": "BBC Entertainment",
+      "category": "verden",
+      "topic": "underholdning",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798857232.0
+    },
+    {
       "source": "The Guardian",
       "category": "verden",
       "topic": "annet",
       "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
       "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-      "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a wee",
+      "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries i",
       "date_label": "02.01.2027",
       "timestamp": 1798856680.0
     },
     {
-      "source": "Al Jazeera English",
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-      "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+      "title": "JetBlue plane lands with front landing gear up in Florida - CNN",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXY3cTVhbU04Nk5YS3lsMThZM1o3UE9TZ2lNMFhnYlRoQ0RRSnQxaF9QWU9Gc2MxT3Bad00wRGhVX2hHSG8yWHVXbXBGMnlPZ0pQcHZ5YTFyRGRreWE4UnFEOG5tQ1Jub0s3RU9Id0hYWnB5RWVVQTNha1hnUWh4Q0xpQ0xwSWU4ckhBTGZOY1dLaVB4VEVOOWN0aWxieWJtZEs1TnIzaHo4NGJWZlE?oc=5",
+      "summary": "JetBlue plane lands with front landing gear up in Florida CNN",
       "date_label": "02.01.2027",
-      "timestamp": 1798855560.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
-      "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is anticipating its hottest day of the summer so far, with temperatures forecast to reach 42C and heatwave warnings in place across western and northern Australia, while tropical lows devel",
-      "date_label": "02.01.2027",
-      "timestamp": 1798854729.0
+      "timestamp": 1798855800.0
     },
     {
       "source": "CNN",
@@ -72,44 +622,24 @@
       "timestamp": 1798854540.0
     },
     {
-      "source": "Al Jazeera English",
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+      "title": "Deb Haaland sworn in as first Native American female governor in US history - CNN",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlJMMWRGU2lkVjRVSVhSNndWWTFMamdvUUh6WWFobTU2RE9FcEtOMjNEZ3IzWWVKQldCNVhTdWVzUTN2OWdjcmhzT2U2alpBLUxMWTQxY2VYbWpoTU05WFMxRGtVMmlWQWRuZzh6N1pZbkpIbE9TSDdCS1Jnd2hmcU9scm53Tm41VmVCX2J1c1ZWc2V1ZVE?oc=5",
+      "summary": "Deb Haaland sworn in as first Native American female governor in US history CNN",
       "date_label": "02.01.2027",
-      "timestamp": 1798853416.0
+      "timestamp": 1798853400.0
     },
     {
-      "source": "Al Jazeera English",
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-      "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+      "title": "Source: Iran’s Supreme Leader among targets of Israeli strikes - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnBUS2JBZGMzRUZXR2RjUXlpTElvTXc4ZDl5cmE2bEU4VjUtVGUtcVdGTEVBNGI4MEZsVlA2QnhSVEtRM0Q3NHpld2p6YVhqV2I2U05uNzZYVzRzNktnMWVtQjVtUUlVT1ZEOWwtWWV5R2xYX09UZHlDSWwyNDRlYkdZYndWdF9lR1lJ?oc=5",
+      "summary": "Source: Iran’s Supreme Leader among targets of Israeli strikes CNN",
       "date_label": "02.01.2027",
-      "timestamp": 1798853348.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "California hit by flash floods on New Year’s Day",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-      "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-      "date_label": "02.01.2027",
-      "timestamp": 1798852029.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Uganda’s Mount Elgon families fight to keep their land",
-      "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-      "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
-      "date_label": "02.01.2027",
-      "timestamp": 1798851324.0
+      "timestamp": 1798851878.0
     },
     {
       "source": "CNN",
@@ -122,34 +652,24 @@
       "timestamp": 1798849620.0
     },
     {
-      "source": "Al Jazeera English",
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Explosions reported in Tel Aviv and Jerusalem",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-      "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "title": "At least 19 Palestinians killed in Israeli strikes, highest daily toll health officials say - CNN",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcFY2Nm5haVBkbVBCcTdRWnhrd1ZIS0F5VEVuVjdUUFFkX1VqX1c2cXlqdnNOVFhrUUszZlJva0MtcC1RNFZtWDBHdWt0SmhVUG9zczJuaFdBMkhWeDVJV1pLN1FfN09vYmsycU8zUlJjejliSnlPUnFrV0dJRjdHampuX19kbENHclhnbHlXV3pkd2NNNWlBdUZUb3o4OXp5Q2EwMENzbFB2RDBYLXV3bG14NGQ0NlZNdEVpNGMwZnNCSE0zLUhYMTh5NW5UUVN1Xzc2RU9FQThldWJ1MXc?oc=5",
+      "summary": "At least 19 Palestinians killed in Israeli strikes, highest daily toll health officials say CNN",
       "date_label": "02.01.2027",
-      "timestamp": 1798849483.0
+      "timestamp": 1798848900.0
     },
     {
       "source": "BBC Sport",
       "category": "verden",
       "topic": "sport",
-      "title": "Littler to face Humphries in huge semi-final clash",
+      "title": "Littler to face Humphries in titanic semi-final tie",
       "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "summary": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
       "date_label": "02.01.2027",
       "timestamp": 1798848222.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-      "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
-      "date_label": "02.01.2027",
-      "timestamp": 1798848000.0
     },
     {
       "source": "NRK",
@@ -162,64 +682,24 @@
       "timestamp": 1798847823.0
     },
     {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "US, Israel launch new strikes on Iran",
-      "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798847520.0
-    },
-    {
       "source": "BBC Sport",
       "category": "verden",
       "topic": "sport",
       "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
-      "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
       "date_label": "01.01.2027",
       "timestamp": 1798847499.0
     },
     {
-      "source": "BBC Politics",
-      "category": "verden",
-      "topic": "politikk",
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798846966.0
-    },
-    {
-      "source": "Al Jazeera English",
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Trump says US and Israel have resumed strikes on Iran",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-      "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+      "title": "Sirens heard in Tel Aviv after wave of Iran explosions - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWhfdjVYd0E3YTJQRGJPUjVwbmhBbDE4SEZySU42Wk1DcklfMUZHYUhwZUNwUkZwNUdZYmszWDJsSERRY3VReE9IMWlvN2g2MkFGcWtneTdoY1hTclFFdldBM3E4TkxEa2xweFlpWEQ3b295b2UxbW9GNDFIeE02MExHM0hFaWk2?oc=5",
+      "summary": "Sirens heard in Tel Aviv after wave of Iran explosions CNN",
       "date_label": "01.01.2027",
-      "timestamp": 1798846960.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-      "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798846645.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
-      "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798846377.0
+      "timestamp": 1798845772.0
     },
     {
       "source": "BBC Sport",
@@ -232,20 +712,20 @@
       "timestamp": 1798845476.0
     },
     {
-      "source": "Al Jazeera English",
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Iran fires missiles after new joint US-Israeli attack",
-      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-      "summary": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+      "title": "Source: US and Israel launch major strikes against Iran - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUQ5RGNDNDN3aHAyS01VZC1hM3RvRTV4M2YxSkxqTmU5cU5sOUxBcV9iY2ZmX1VNVkdQcnhlMUF3M0hxOEFTcWpVSV9NRHY2a3p1VGNtLUF6N1pEd0s2NUkyZUZMcHFGUDdEUUpXVDdLTW5ZeE41clA3dUdmd0wwTElJOA?oc=5",
+      "summary": "Source: US and Israel launch major strikes against Iran CNN",
       "date_label": "01.01.2027",
-      "timestamp": 1798845296.0
+      "timestamp": 1798845356.0
     },
     {
       "source": "BBC Sport",
       "category": "verden",
       "topic": "sport",
-      "title": "Knight shines as Gloucester beat Bristol in snow",
+      "title": "Four-try Knight shines as Gloucester beat Bristol in snow",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
       "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
       "date_label": "01.01.2027",
@@ -292,22 +772,12 @@
       "timestamp": 1798844123.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "UK migrant crossings fall to lowest level in six years in 2026",
-      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-      "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798843962.0
-    },
-    {
       "source": "NRK",
       "category": "norge",
       "topic": "annet",
-      "title": "USA og Israel har angrepet Iran",
-      "url": "https://www.nrk.no/artikkel/usa-og-israel-har-angrepet-iran-1537395",
-      "summary": "Det er hørt eksplosjoner flere steder i Iran, og Iran skal ha svart med å skyte missiler mot Israel. Operasjonen kan bli langvarig, ifølge Israel.",
+      "title": "Trump: Har angrepet 159 mål i Iran",
+      "url": "https://www.nrk.no/artikkel/trump-har-angrepet-159-mal-i-iran-1537395",
+      "summary": "Presidenten har lagt ut et kart som viser det omfattende angrepet.",
       "date_label": "01.01.2027",
       "timestamp": 1798843896.0
     },
@@ -372,16 +842,6 @@
       "timestamp": 1798842909.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Did Iran supply Cuba with drones? What we know about US claims",
-      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-      "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798842770.0
-    },
-    {
       "source": "BBC World",
       "category": "verden",
       "topic": "annet",
@@ -412,14 +872,14 @@
       "timestamp": 1798840740.0
     },
     {
-      "source": "Al Jazeera English",
+      "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Several injured after truck explodes in New York",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-      "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+      "title": "Cuban officials display damaged military facility after US strikes - CNN",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kRHFsT3huNHROQUZkOVZuZ0VGZUZkTnRKbEhCd25EdC02RTlQYVJZVWRlY3J5SC1WSHRCZ1VfVWNIZ2k5dDVGTno5aDlaWHRvN0ZQbXpzZlBDZGdka0hRbWg4MmlzU1cweTJzR1h3?oc=5",
+      "summary": "Cuban officials display damaged military facility after US strikes CNN",
       "date_label": "01.01.2027",
-      "timestamp": 1798840192.0
+      "timestamp": 1798840365.0
     },
     {
       "source": "BBC World",
@@ -430,16 +890,6 @@
       "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "date_label": "01.01.2027",
       "timestamp": 1798840127.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "New year storm hits California",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-      "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-      "date_label": "01.01.2027",
-      "timestamp": 1798839966.0
     },
     {
       "source": "Avisa Oslo",
@@ -482,16 +932,6 @@
       "timestamp": 1798839279.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "French police investigate new year explosion that injured dozens",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-      "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-      "date_label": "01.01.2027",
-      "timestamp": 1798838874.0
-    },
-    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
@@ -502,16 +942,6 @@
       "timestamp": 1798836480.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-      "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798836070.0
-    },
-    {
       "source": "BBC World",
       "category": "verden",
       "topic": "annet",
@@ -520,16 +950,6 @@
       "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
       "date_label": "01.01.2027",
       "timestamp": 1798835919.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-      "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798834714.0
     },
     {
       "source": "BBC Sport",
@@ -562,16 +982,6 @@
       "timestamp": 1798833780.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Thousands take part in Dutch new year dive into sea",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-      "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798833643.0
-    },
-    {
       "source": "Nordre Aker Budstikke",
       "category": "lokalt",
       "topic": "annet",
@@ -580,16 +990,6 @@
       "summary": "Ansatte har måttet gripe inn fysisk flere ganger. Så skal mannen ha oppsøkt en av dem på gata.",
       "date_label": "01.01.2027",
       "timestamp": 1798833600.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-      "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798833545.0
     },
     {
       "source": "BBC World",
@@ -632,16 +1032,6 @@
       "timestamp": 1798831684.0
     },
     {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-      "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "date_label": "01.01.2027",
-      "timestamp": 1798831424.0
-    },
-    {
       "source": "CNN",
       "category": "verden",
       "topic": "annet",
@@ -650,16 +1040,6 @@
       "summary": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor CNN",
       "date_label": "01.01.2027",
       "timestamp": 1798831254.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-      "summary": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798830902.0
     },
     {
       "source": "BBC Sport",
@@ -680,16 +1060,6 @@
       "summary": "The United Nations peacekeeping force in Lebanon has begun its phased withdrawal after nearly five decades. Some operations will continue until the end of 2027 to prevent an abrupt security transition.",
       "date_label": "01.01.2027",
       "timestamp": 1798829040.0
-    },
-    {
-      "source": "Al Jazeera English",
-      "category": "verden",
-      "topic": "annet",
-      "title": "What might happen if the global cost of living crisis continues?",
-      "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-      "summary": "Governments grapple with domestic impact of international crises.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798828622.0
     },
     {
       "source": "CNN",
@@ -755,8 +1125,8 @@
       "source": "NRK",
       "category": "norge",
       "topic": "annet",
-      "title": "Sametings­‡presidenten i nyttårstalen: – 50.000 flere samisktalende",
-      "url": "https://www.nrk.no/artikkel/sametingspresidenten-i-nyttarstalen-50000-flere-samisktalende-1537080",
+      "title": "Sametings­‡presidenten i nyttårstalen: Ønsker 50.000 flere samisktalende",
+      "url": "https://www.nrk.no/artikkel/sametingspresidenten-i-nyttarstalen-onsker-50000-flere-samisktalende-1537080",
       "summary": "I nyttårstalen for 2027 setter sametingspresident Silje Karine Muotka et mål om 50.000 flere samisktalende om 100 år. Hun bruker også talen til å minnes kong Harald og støtte grønlandske kvinner.",
       "date_label": "01.01.2027",
       "timestamp": 1798825806.0
@@ -790,16 +1160,6 @@
       "summary": "Etter eit år med studium i utlandet, seier Emilie Enger Mehl at ho gjerne vil gjera ein jobb for Senterpartiet igjen.",
       "date_label": "01.01.2027",
       "timestamp": 1798825002.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Inside Havana shipyard targeted by US strikes",
-      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798823558.0
     },
     {
       "source": "Avisa Oslo",
@@ -892,16 +1252,6 @@
       "timestamp": 1798819625.0
     },
     {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’ - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUNVeUlYcmdJS3NxNkt2VVQ0aDU4YzgyOXVzTzhfNG1EZW9najJDZnZSNlB2QnJ4dWZCQk5ZcF9fN3pBWG1CaVQ4dXlIekVXTTFMYzZGRVJzQ3hEbC1FY0xVc25wREdwNW52N1lLbVNXbVF0U1VLdHhlSEd0aW1aSnUzdk1vZVhlbnBYYlFnQ3NjM2dma3l5OFc3MTBKSEdPdUM0U2R4Qk9oTV9iOHJ0MzZuS3VZckJBWERDRjk4Nm1nNGk3Zm9QYnZ3?oc=5",
-      "summary": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’ CNN",
-      "date_label": "01.01.2027",
-      "timestamp": 1798819320.0
-    },
-    {
       "source": "The Guardian",
       "category": "verden",
       "topic": "annet",
@@ -946,7 +1296,7 @@
       "category": "verden",
       "topic": "annet",
       "title": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say - CNN",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNSTJpMzVHQno5TU9NRnVsYWlBSjVKTEN0Y0syZ3BmX3c0RWtoa3JOTkU5U3BCQ2VJaWljVVpGVkx2Mmk1SEdBM0ZMbFVwVTFSMWdRaExCX3p6enBJV20zbVh4a1NWNk9kSXd4Sjl0YnBRZXdQYW5zQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kcUFNLURpYXNibFc3VWIyZnRxbDRvQ0oxRUYyZXhGd29ZSjJRUlRsS292WHpDdUcxUlBnMzh1VkF6Z0ZQWWRfVDFoNl9FOF9odGpPRzRfTjY3RGZBM0NySHBfR3FFeDFzRHdjQWxkOEZ2dVY1QjRjUS0xVGladw?oc=5",
       "summary": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say CNN",
       "date_label": "01.01.2027",
       "timestamp": 1798815661.0
@@ -1000,16 +1350,6 @@
       "summary": "Julenissen kommer tidlig i år dersom SV får viljen sin.",
       "date_label": "01.01.2027",
       "timestamp": 1798813402.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798813166.0
     },
     {
       "source": "The Guardian Technology",
@@ -1085,16 +1425,6 @@
       "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Trump says ‘good chance’ of working with Democrats - CNN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1hJRElRZmlDaGVBUFU0Q1dQM1pqM3c2bWQ4cjdfcXFsaHRmLVc1T0s3bUZUWVhVNGdWTVNSQlNuWTVvaUJjeV9yQWJ3VDNTYTJtQjlfX01kWTdiaG9FVzMxb20zbUJvS2J3anJEcHJOdDdyTzhWMFBSZDA2UWdDdzFNTU5SbmtsenZJOC12Zl9mLXdnbXRHS09fdUZCT2dl?oc=5",
-      "summary": "Trump says ‘good chance’ of working with Democrats CNN",
-      "date_label": "01.01.2027",
-      "timestamp": 1798810380.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
       "title": "Lil Jon reflects on losing his son - CNN",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUxSUHRYUTZwOXZrYzc2ZXVsWmJPU2tub2s5cGJXOGozVXQwTTB0R1VUU1pWZ3htSEs2SFdzSmExaUlnVUVFSURSZ1BQaTVrNVU2bC1QcG5GSkxyNVpvRTBwcWhIYzRNeUhXbVJVa1cwQWZySklUcmNtdEhVSmlJOWlPSm94T1Bn?oc=5",
       "summary": "Lil Jon reflects on losing his son CNN",
@@ -1130,16 +1460,6 @@
       "summary": "I hoppuka må herrene og kvinnene dele garderobe. Det skaper utfordringer.",
       "date_label": "01.01.2027",
       "timestamp": 1798809117.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "We discussed following legends - Maresca on Moyes chat",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798807854.0
     },
     {
       "source": "Deutsche Welle",
@@ -1182,16 +1502,6 @@
       "timestamp": 1798806417.0
     },
     {
-      "source": "Avisa Oslo",
-      "category": "lokalt",
-      "topic": "annet",
-      "title": "Enige etter tre år med forsinkelser: Nå skal de endre parkerings-Oslo",
-      "url": "https://www.ao.no/enige-etter-tre-ar-med-forsinkelser-na-skal-de-endre-parkerings-oslo/s/80-128-128597",
-      "summary": "Etter mange forsinkelser har byrådet blitt enige seg i mellom om hvordan framtidas parkeringsnorm skal se ut.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798806183.0
-    },
-    {
       "source": "NRK",
       "category": "norge",
       "topic": "annet",
@@ -1222,6 +1532,16 @@
       "timestamp": 1798804819.0
     },
     {
+      "source": "The Guardian Technology",
+      "category": "verden",
+      "topic": "teknologi",
+      "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+      "summary": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, asking it for advice on gardening, children’s activities and her marit",
+      "date_label": "01.01.2027",
+      "timestamp": 1798804819.0
+    },
+    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
@@ -1230,16 +1550,6 @@
       "summary": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
       "date_label": "01.01.2027",
       "timestamp": 1798804800.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798804027.0
     },
     {
       "source": "Deutsche Welle",
@@ -1315,16 +1625,6 @@
       "source": "CNN",
       "category": "verden",
       "topic": "annet",
-      "title": "Extreme weather batters California on New Year’s Eve - CNN",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkxXRVJxT3ptZXdrN1hLaGlWR0pGTzhfQmhLUE1UVGptVWc5M3RoVWotS09Ka1VuOGtZUjN1Qy1RQ0RkTVBRNDNsTTc3bTRBVDZ0aGNzeDBQbVV0VTMza04wOXdQR0RGMUtjaDFpWDdtekJYNlQ3aDhLUjVMQVlILUc4R2pTdEJMTkZ1b0tLVzVpTzN2SzRXTW5STmV4Qjh4cUltS2UtZ1BObHlE?oc=5",
-      "summary": "Extreme weather batters California on New Year’s Eve CNN",
-      "date_label": "01.01.2027",
-      "timestamp": 1798801440.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
       "title": "CNN Exclusive: He runs one of the country’s top cancer centers, but he almost missed his own diagnosis - CNN",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zZnRVb3FqOERyeEVUNlpudUx1bWIxbEs4U0RDajFXclRnWlhTcEdPNUo0SG5XSXhHallKaUpiTVRCTU5LSzF4SnFkMm5qVjMxODRPSzczei0wY2NYM2VoRmlIeVFtN2w2SnNaTGkwdXZFZV9VRzhuaFZB?oc=5",
       "summary": "CNN Exclusive: He runs one of the country’s top cancer centers, but he almost missed his own diagnosis CNN",
@@ -1362,56 +1662,6 @@
       "timestamp": 1798800961.0
     },
     {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "12 personar fekk augeskadar på nyttårsaftan",
-      "url": "https://www.nrk.no/artikkel/12-personar-fekk-augeskadar-pa-nyttarsaftan-1537330",
-      "summary": "Barn under 15 år blant fire med alvorlege augeskader etter nyttårsfeiringa. No vil Blindeforbundet ha forbod mot privat fyrverkeri.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798800664.0
-    },
-    {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "Nyttårsbarnet født klokken 00.01",
-      "url": "https://www.nrk.no/artikkel/nyttarsbarnet-fodt-klokken-0001-1537370",
-      "summary": "Årets første verdensborger kom til verden på St. Olavs i Trondheim med minst mulig margin. Det samme gjorde jordmoren hans for 32 år siden.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798798930.0
-    },
-    {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "Skalv på startstreken før sin første pallplass: – Jeg blir veldig kald av meg",
-      "url": "https://www.nrk.no/artikkel/skalv-pa-startstreken-for-sin-forste-pallplass-jeg-blir-veldig-kald-av-meg-1537362",
-      "summary": "Kristin Austgulen Fosnæs fikk en drømmestart på Tour de Ski. For Milla Grosberghaugen Andreassen gikk det langt verre.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798798415.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "If 2026 was a hinge year, 2027 will be a test of endurance - CNN",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84em5CcXgtTS1jTDMwXzNpeVhCRXlUUFBLeHBFNlNYTzJ6d25FdzEtcnBGVFBGZkdpX01RSGpIaVc2d2llbHQ3dFdqU3AyR0o2TGdwdVNkU28zdk1VTlppRGxLRFpBOVJ4aUt2QWkta0JScHp4dWpQc3A4MDhlNVU?oc=5",
-      "summary": "If 2026 was a hinge year, 2027 will be a test of endurance CNN",
-      "date_label": "01.01.2027",
-      "timestamp": 1798797621.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "I’m a weight loss doctor. Here are 5 myths I wish my patients would ignore – and 1 thing I always recommend - CNN",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85NWpJVFM1SG1zX01XVlhCQ0FiY21vc290Qm9oRTFKblBYQ0VZb1Z5U3BWLWlrRDhsb0RqbzMyM0d4TWU5aUl2VDlfY0VEZkJvcmxQMlJhUExUNzBwRUVwbXU1bFRwZFNJbjl6Z21abFJBZw?oc=5",
-      "summary": "I’m a weight loss doctor. Here are 5 myths I wish my patients would ignore – and 1 thing I always recommend CNN",
-      "date_label": "01.01.2027",
-      "timestamp": 1798797620.0
-    },
-    {
       "source": "The Guardian",
       "category": "verden",
       "topic": "annet",
@@ -1420,16 +1670,6 @@
       "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tucked into the Downing Street declaration , a joint statement by the Bri",
       "date_label": "01.01.2027",
       "timestamp": 1798797615.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "England face Ireland, France and Italy in World Cup warm-ups",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
-      "summary": "England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798797607.0
     },
     {
       "source": "NRK",
@@ -1452,36 +1692,6 @@
       "timestamp": 1798797226.0
     },
     {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "The surprise contenders in Europe's top leagues",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
-      "date_label": "01.01.2027",
-      "timestamp": 1798797010.0
-    },
-    {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "Ole (16) omkom på Strandafjellet",
-      "url": "https://www.nrk.no/artikkel/ole-16-omkom-pa-strandafjellet-1537366",
-      "summary": "Ole Kvalsvik Settemsdal frå Ålesund omkom i skiulykka på Strandafjellet.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798796713.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Is this really a 'weak ATP era'?",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6rmym3djmvpo?at_medium=RSS&at_campaign=rss",
-      "summary": "Going into the 2027 season, the quality of the ATP top 10 and Alexander Zverev's status as world number one remains under question - so is this a weak era?",
-      "date_label": "01.01.2027",
-      "timestamp": 1798796477.0
-    },
-    {
       "source": "BBC Entertainment",
       "category": "verden",
       "topic": "underholdning",
@@ -1502,16 +1712,6 @@
       "timestamp": 1798795969.0
     },
     {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "Hektisk nyttårsnatt for politiet: – Ein del har nok ikkje hatt den beste starten på 2027",
-      "url": "https://www.nrk.no/artikkel/hektisk-nyttarsnatt-for-politiet-ein-del-har-nok-ikkje-hatt-den-beste-starten-pa-2027-1537353",
-      "summary": "Politiet har hatt meir enn nok å gjera i natt.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798795702.0
-    },
-    {
       "source": "BBC Entertainment",
       "category": "verden",
       "topic": "underholdning",
@@ -1522,66 +1722,6 @@
       "timestamp": 1798795354.0
     },
     {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "The Top 10 crime and justice stories of 2026 - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvWDBLS3JuME8wcGJ2T3R3VlUyRVFkaGpYWWZZQnNxanFSMUstdmtHa0pORW1DNmEtbFZ0bzA3ZDY2dE5MLVVkc0pNcV9hYklyXzVDeXlUZy02VVpteDU5YlRBZw?oc=5",
-      "summary": "The Top 10 crime and justice stories of 2026 CNN",
-      "date_label": "01.01.2027",
-      "timestamp": 1798794021.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Fake shopping sites may curb impulse buying. Would they work for you? - CNN",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VR3BqaDdFX1JONU5KXzFEbzlIWFBhSkZpTXNuQ1JpSzN1SDA0RVVGNElIZ3p6cFVqempPSkoxN0szQVRWQ0ZLdUVJUUtsUzBNeERkUVhCbXpMZzczWnRYVEltdVFLS01LRmMyZkFVd29ZbWRMdVdzOTJqSHdwQQ?oc=5",
-      "summary": "Fake shopping sites may curb impulse buying. Would they work for you? CNN",
-      "date_label": "01.01.2027",
-      "timestamp": 1798794020.0
-    },
-    {
-      "source": "The Guardian Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "The iPhone is turning 20: share your memories",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
-      "summary": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold since its launch – and it’s not unlikely that you’re using one to read this. To mark 20 years of the iPhone, we’d l",
-      "date_label": "01.01.2027",
-      "timestamp": 1798794016.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "Will 2027 finally see a new name on the Rugby World Cup?",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
-      "summary": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
-      "date_label": "01.01.2027",
-      "timestamp": 1798793681.0
-    },
-    {
-      "source": "BBC Sport",
-      "category": "verden",
-      "topic": "sport",
-      "title": "The rising cost of running a marathon",
-      "url": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
-      "summary": "The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798793141.0
-    },
-    {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "Ukraina: Seks sivile drept under nyttårsvåpenhvilen",
-      "url": "https://www.nrk.no/artikkel/ukraina-seks-sivile-drept-under-nyttarsvapenhvilen-1537361",
-      "summary": "Begge parter beskylder hverandre for brudd på den andre av tre våpenhviler.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798792745.0
-    },
-    {
       "source": "Deutsche Welle",
       "category": "verden",
       "topic": "annet",
@@ -1590,26 +1730,6 @@
       "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
       "date_label": "01.01.2027",
       "timestamp": 1798792620.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Cheri Oteri tells Andy and Anderson about her NYE celebrity encounters - CNN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGwwclgwRlB5WTBoWHdmOTM1Sk4wX0NSdEdkM3VmTUJ4X0NJcEVMamlPeVEtNnpucDkxNEQ1MW1UYnVNaXlBckxmNlhlMlZsaUNhODZDbWxCTjVDWU9aX2V0SzhCMXY1bFJhNGE0WHdCbkNTay1WMzNQdFJUeFJLVl9YTU5ISm9hQzZzNUNPRHZ5bUh3aUkzM1VBSQ?oc=5",
-      "summary": "Cheri Oteri tells Andy and Anderson about her NYE celebrity encounters CNN",
-      "date_label": "01.01.2027",
-      "timestamp": 1798790482.0
-    },
-    {
-      "source": "NRK",
-      "category": "norge",
-      "topic": "annet",
-      "title": "Ukrainske myndigheter: Seks drept under nyttårsvåpenhvilen",
-      "url": "https://www.nrk.no/nyheter/ukrainske-myndigheter_-seks-drept-under-nyttarsvapenhvilen-1.18099197",
-      "summary": "Seks sivile er drept og 15 personer er såret i russiske angrep siden starten av en våpenhvile 30. desember, melder den ukrainske generalstaben fredag. Ukraina har registrert 4.681 droneangrep, 990 tilfeller av beskytning og 55 angrepsaksjoner i løpet av fredsperioden, ifølge Reuters. Samtidig kommer Russland med påstand om at Ukraina har brutt våpe",
-      "date_label": "01.01.2027",
-      "timestamp": 1798790144.0
     },
     {
       "source": "BBC Sport",
@@ -1692,36 +1812,6 @@
       "timestamp": 1798781700.0
     },
     {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-      "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher regulations on the use of the water craft, but says she forgives the ",
-      "date_label": "01.01.2027",
-      "timestamp": 1798781262.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "India news: Race to find dozens missing under snow in Kashmir",
-      "url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798780920.0
-    },
-    {
-      "source": "CNN",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Why is Gen Z embracing a generation it once mocked? - CNN",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0UnlyUEJPNmJtZHhWbHYzQms5aUdZaFlhQnNrWDBFSk1qNmwtRC15V09oelRhd3U2UnpVdUNwUE4tOThMZ09NOUdyTS1tVjdxTFEyQk5fbFNpOENUM21DLU9OSXpGemFkMXFDeHJEZw?oc=5",
-      "summary": "Why is Gen Z embracing a generation it once mocked? CNN",
-      "date_label": "01.01.2027",
-      "timestamp": 1798779681.0
-    },
-    {
       "source": "The Guardian Technology",
       "category": "verden",
       "topic": "teknologi",
@@ -1730,16 +1820,6 @@
       "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates furt",
       "date_label": "01.01.2027",
       "timestamp": 1798779610.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798776627.0
     },
     {
       "source": "BBC Entertainment",
@@ -1770,16 +1850,6 @@
       "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech exp",
       "date_label": "01.01.2027",
       "timestamp": 1798765347.0
-    },
-    {
-      "source": "The Guardian",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-      "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threa",
-      "date_label": "31.12.2026",
-      "timestamp": 1798759227.0
     },
     {
       "source": "Nordre Aker Budstikke",
@@ -1822,16 +1892,6 @@
       "timestamp": 1798757118.0
     },
     {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-      "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
-      "date_label": "31.12.2026",
-      "timestamp": 1798750860.0
-    },
-    {
       "source": "BBC World",
       "category": "verden",
       "topic": "annet",
@@ -1850,16 +1910,6 @@
       "summary": "Uværet kan for alvor treffe Oslo på det som for mange er verst tenkelig tidspunkt.",
       "date_label": "31.12.2026",
       "timestamp": 1798745189.0
-    },
-    {
-      "source": "Deutsche Welle",
-      "category": "verden",
-      "topic": "annet",
-      "title": "India's space start-ups struggle to lift off commercially",
-      "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "A growing start-up sector and rising investment have yet to make India a major force in the global space market.",
-      "date_label": "31.12.2026",
-      "timestamp": 1798741320.0
     },
     {
       "source": "BBC Entertainment",
@@ -1957,7 +2007,7 @@
       "topic": "annet",
       "title": "The world celebrates Beethoven's bicentennial",
       "url": "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives, and an exploration of why the composer's music remains so compelling.",
+      "summary": "The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives and an exploration of why the composer's music remains so compelling.",
       "date_label": "31.12.2026",
       "timestamp": 1798728300.0
     },
@@ -2102,16 +2152,6 @@
       "timestamp": 1798711904.0
     },
     {
-      "source": "The Guardian Technology",
-      "category": "verden",
-      "topic": "teknologi",
-      "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
-      "summary": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm. The crew and scientists onboard are preparing to study chemical weapons dumped at sea after the second world war",
-      "date_label": "31.12.2026",
-      "timestamp": 1798711248.0
-    },
-    {
       "source": "The Guardian Culture",
       "category": "verden",
       "topic": "kultur",
@@ -2232,16 +2272,6 @@
       "timestamp": 1798693242.0
     },
     {
-      "source": "BBC Entertainment",
-      "category": "verden",
-      "topic": "underholdning",
-      "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
-      "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
-      "date_label": "31.12.2026",
-      "timestamp": 1798682268.0
-    },
-    {
       "source": "BBC Technology",
       "category": "verden",
       "topic": "teknologi",
@@ -2250,16 +2280,6 @@
       "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "date_label": "31.12.2026",
       "timestamp": 1798681959.0
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "annet",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "date_label": "31.12.2026",
-      "timestamp": 1798679769.0
     },
     {
       "source": "BBC Sport",
@@ -2380,26 +2400,6 @@
       "summary": "As more Americans buck traditional religion, they’re finding ‘re-enchantment’ in alternative spirituality There are now more pagans in the United States than Presbyterians. There are three times as many shops selling occult, magic and new age merchandise than there are Christian bookstores. And the number of adults in the US who “definitely” believ",
       "date_label": "30.12.2026",
       "timestamp": 1798639225.0
-    },
-    {
-      "source": "The Guardian Culture",
-      "category": "verden",
-      "topic": "kultur",
-      "title": "The best of the best: 2026’s most unmissable books, shows, films, music and games",
-      "url": "https://www.theguardian.com/culture/ng-interactive/2026/dec/31/the-best-of-the-best-2026s-most-unmissable-books-shows-films-music-and-games",
-      "summary": "If you couldn’t keep up with new releases – and have been overwhelmed by all the year-end lists – here’s a wrap of the Guardian’s favourites to keep you occupied over the holidays *** Continue reading...",
-      "date_label": "30.12.2026",
-      "timestamp": 1798639224.0
-    },
-    {
-      "source": "BBC Entertainment",
-      "category": "verden",
-      "topic": "underholdning",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "date_label": "30.12.2026",
-      "timestamp": 1798635081.0
     }
   ]
 }
